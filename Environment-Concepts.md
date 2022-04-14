@@ -4,6 +4,9 @@ Overall mood board for the environmental aesthetics of the game.
 
 [Pinterest Board](https://www.pinterest.com.au/huelik/vc-enviro/?invite_code=bcb7c9d856f846bca35bc983d1b30b52&sender=635148491106304119) for additional visuals. Note: Pachinko rooms are predominately for Stretch Level 2; Warehouse and Grow Rooms for Stretch Level 3
 
+# Concept art #
+tbc
+
 # Level 1 #
 ## Sketches ##
 The current rough sketches showing the layout and design of the buildings. Level blockout provided by Deklan, designed by Deklan and Phoebe.
@@ -15,3 +18,4 @@ The current rough sketches showing the layout and design of the buildings. Level
 ![](https://cdn.discordapp.com/attachments/953100049905238056/963776167289163797/L1_backway_sketch.png)
 
 **Basement with VIP bar**
+![](https://cdn.discordapp.com/attachments/953100049905238056/964093340293423204/L1_Basement_3_floorplan_sketch2.png)
