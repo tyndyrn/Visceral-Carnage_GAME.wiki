@@ -9,7 +9,7 @@ tbc
 
 # Level 1 Concepting #
 ## Sketches ##
-The current rough sketches showing the layout and design of the buildings. Level blockout provided by Deklan, designed by Deklan and Phoebe.
+The current rough sketches showing the layout and design of the buildings. Level blockout provided by Deklan, designed by Deklan and Phoebe. These layouts will be updated as things change.
 
 **Front**
 ![](https://cdn.discordapp.com/attachments/953100049905238056/963775090225451008/L1_front_sketch.png)
