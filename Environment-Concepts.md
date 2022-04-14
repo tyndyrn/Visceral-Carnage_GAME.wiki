@@ -7,7 +7,7 @@ Overall mood board for the environmental aesthetics of the game.
 # Concept art #
 tbc
 
-# Level 1 #
+# Level 1 Concepting#
 ## Sketches ##
 The current rough sketches showing the layout and design of the buildings. Level blockout provided by Deklan, designed by Deklan and Phoebe.
 
