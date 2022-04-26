@@ -21,7 +21,7 @@ The following are sketches showing the external design of the buildings and layo
 ![](https://cdn.discordapp.com/attachments/953100049905238056/964093340293423204/L1_Basement_3_floorplan_sketch2.png)
 
 _Previous layout after discussion with Deklan_
-![](https://cdn.discordapp.com/attachments/953100049905238056/964093340293423204/L1_Basement_3_floorplan_sketch2.png)
+![](https://cdn.discordapp.com/attachments/953100049905238056/963776224730169384/L1_Basement_3_floorplan_sketch.png)
 
 **Ground level with living space**
 ![](https://cdn.discordapp.com/attachments/953100049905238056/964138096318877766/L1_Ground_1_floorplan_sketch.png)
