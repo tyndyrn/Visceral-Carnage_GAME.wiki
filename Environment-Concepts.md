@@ -9,7 +9,7 @@ tbc
 
 # Level 1 Concepting #
 ## Sketches ##
-The current rough sketches showing the layout and design of the buildings. Level blockout provided by Deklan, designed by Deklan and Phoebe. These layouts will be updated as things change.
+The following are sketches showing the external design of the buildings and layout of large objects within the rooms of the gang's hideout. The base level block-out was provided by Deklan with the overall level designed by Deklan and Phoebe. Screenshots of the block out were taken by myself after pulling the level apart in Maya to get a better view for the sketch out. The sketches are open to interpretation due to scale differences between the actual model and my understanding of the scale within a 2D plane.
 
 **Front**
 ![](https://cdn.discordapp.com/attachments/953100049905238056/963775090225451008/L1_front_sketch.png)
@@ -19,3 +19,13 @@ The current rough sketches showing the layout and design of the buildings. Level
 
 **Basement with VIP bar**
 ![](https://cdn.discordapp.com/attachments/953100049905238056/964093340293423204/L1_Basement_3_floorplan_sketch2.png)
+
+_Previous layout after discussion with Deklan_
+![](https://cdn.discordapp.com/attachments/953100049905238056/964093340293423204/L1_Basement_3_floorplan_sketch2.png)
+
+**Ground level with living space**
+![](https://cdn.discordapp.com/attachments/953100049905238056/964138096318877766/L1_Ground_1_floorplan_sketch.png)
+
+**Back of buildings facing the gang hideout front**
+A stretch goal though not all aspects need to be modelled. The back of the buildings are considered a low priority as the player will be spending most time moving towards the hideout and navigating the inside of it. Some of these details can be used for other external sides of the external buildings.
+![](https://cdn.discordapp.com/attachments/953100049905238056/964137108983922708/L1_backwall_sketch.png)
