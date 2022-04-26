@@ -11,12 +11,14 @@ Enemy NPC design 2 - Yakuza
 # 3D Model
 
 The base character is modeled using Autodesk Maya. I used a combination of the 2D enemy character references and real-human photos while creating the base model.
-The base model is separated into 3 separate pieces: the base character body (inc. neck piece), lightbulb glass, lightbulb filament
+The base model is separated into 3 separate pieces: the base character body (inc. neck piece), lightbulb glass, lightbulb filament. This allows for simple changes - such as adding alt shapes for the lightbulb glass.
 
 ## Development Work in Progress
 ![WIP1](https://cdn.discordapp.com/attachments/960479039733260328/964408893893640262/unknown.png) ![WIP2](https://cdn.discordapp.com/attachments/960479039733260328/964415179368574976/unknown.png)
 
-Initially, the model's hands were created with the fingers separate, following the original 2D reference sheet. After some discussion and consideration, the hands were changed to have the middle and ring fingers combined as one connected piece. This decision was made for several reasons. The first was a stylistic choice - the models are intended to be low-poly and deliberately block-y. I found it challenging to make appealing, 'realistic' hand models without increasing the polycount and being tempted to take it too far detail-wise. Aesthetically, the merged fingers seemed more in line with a low-poly look as opposed to having them as separate, block-y pieces. An advantage for this decision was to streamline how many individual pieces needed to be rigged, and thus animated further down the track. 
+Initially, the model's hands were created with the fingers separate, following the original 2D reference sheet. After some discussion and consideration, the hands were changed to have the middle and ring fingers combined as one connected piece. 
+
+This decision was made for several reasons. The first was a stylistic choice - the models are intended to be low-poly and deliberately block-y. I found it challenging to make appealing, 'realistic' hand models without increasing the polycount and being tempted to take it too far detail-wise. Aesthetically, the merged fingers seemed more in line with a low-poly look as opposed to having them as separate, block-y pieces. An advantage for this decision was to streamline how many individual pieces needed to be rigged, and thus animated further down the track. 
 Jackson initially suggested merging all the fingers together and leaving the thumb separate, and as a team we went back and forth discussing versions of this idea and eventually decided on leaving the thumb and index finger separate and merging the middle-ring-pinky fingers together. The thought process behind this was to give the model the ability to hold certain objects (for example, guns) that would require the index finger moving independently to the rest of the hand. After some thought and playing around with the new look for the hands, I suggested also leaving the pinky as it's own piece to make the hand seem more deliberate and less mitten-like, and also giving the freedom to move the pinky separately in animations if desired.
 
 ## Closeups
