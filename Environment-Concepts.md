@@ -46,4 +46,4 @@ The following image compilations were used for the level sketch overs. The major
 ![](https://cdn.discordapp.com/attachments/953100049905238056/963774884968820756/outside_50.png)
 
 **Narrow Alley ways**
-1[](https://cdn.discordapp.com/attachments/953100049905238056/968341091139080232/ref_streetNarrow.png)
+![](https://cdn.discordapp.com/attachments/953100049905238056/968341091139080232/ref_streetNarrow.png)
