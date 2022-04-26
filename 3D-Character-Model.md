@@ -9,7 +9,7 @@ Enemy NPC design 1 - Yankii
 Enemy NPC design 2 - Yakuza
 
 
-### 3D Model
+# 3D Model
 
 Hands:
 
