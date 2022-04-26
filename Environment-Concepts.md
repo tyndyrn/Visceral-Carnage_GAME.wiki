@@ -35,3 +35,15 @@ Note: with the following levels, additional rooms were added after these sketche
 
 _Previous layout after discussion with Deklan_
 ![](https://cdn.discordapp.com/attachments/953100049905238056/963776224730169384/L1_Basement_3_floorplan_sketch.png)
+
+##Additional References##
+The following image compilations were used for the level sketch overs. The majority of images are sourced from locations within Japan and Hong Kong; with google maps used to navigate streets.
+
+**VIP Bar**
+![](https://cdn.discordapp.com/attachments/953100049905238056/968341887029231636/ref_interiorBar.png)
+
+**Street aesthetics**
+![](https://cdn.discordapp.com/attachments/953100049905238056/963774884968820756/outside_50.png)
+
+**Narrow Alley ways**
+1[](https://cdn.discordapp.com/attachments/953100049905238056/968341091139080232/ref_streetNarrow.png)
