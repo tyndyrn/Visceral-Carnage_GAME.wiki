@@ -8,9 +8,11 @@ Enemy NPC design 1 - Yankii
 Enemy NPC design 2 - Yakuza
 ![Yakuza](https://cdn.discordapp.com/attachments/953092025895485460/960745486468386856/Clothing_Ref_2_2.png)
 
-#3D Model
+# 3D Model
 
-I modeled the character using Autodesk Maya
+The base character is modeled using Autodesk Maya. I used a combination of the 2D enemy character references and real-human photos while creating the base model.
+The base model is separated into 3 separate pieces: the base character body (inc. neck piece), lightbulb glass, lightbulb filament
+
 ## Development Work in Progress
 ![WIP1](https://cdn.discordapp.com/attachments/960479039733260328/964408893893640262/unknown.png) ![WIP2](https://cdn.discordapp.com/attachments/960479039733260328/964415179368574976/unknown.png)
 
