@@ -10,8 +10,8 @@ Enemy NPC design 2 - Yakuza
 
 # 3D Model
 
-The base character is modeled using Autodesk Maya. I used a combination of the 2D enemy character references and real-human photos while creating the base model.
-The base model is separated into 3 separate pieces: the base character body (inc. neck piece), lightbulb glass, lightbulb filament. This allows for simple changes - such as adding alt shapes for the lightbulb glass.
+The base character is modeled using Autodesk Maya. I used a combination of Jackson's 2D enemy character references and real-human photos (for proportion control) while creating the model.
+The base model is separated into 3 separate pieces: the main character body (inc. neck piece), lightbulb glass, lightbulb filament. This allows for simple modular changes - such as adding alt shapes for the lightbulb glass, which is a potential "stretch-goal" design for later in the game's polish stages. I kept the glass and filament separate from themselves to allow for other design decisions that could occur later in development - such as a broken glass-alt model for when the player kills enemies, for example. 
 
 ## Development Work in Progress
 ![WIP1](https://cdn.discordapp.com/attachments/960479039733260328/964408893893640262/unknown.png) ![WIP2](https://cdn.discordapp.com/attachments/960479039733260328/964415179368574976/unknown.png)
