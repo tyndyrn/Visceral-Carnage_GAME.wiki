@@ -1,10 +1,12 @@
 The base character is modeled using Autodesk Maya, and rigged for Unreal Engine through Blender. 
 
-Stylistic decisions kept in mind for model:
+**Stylistic notes kept in mind for model:**
 
--Modular - All enemy characters use the same base model with clothing showing whether the enemy NPC is a Yakuza or Yankii (clothing doesn't indicate whether an NPC is melee or ranged, however)
+-Modular - All enemy characters use the same base model with clothing showing whether the enemy NPC is a _Yakuza_ or _Yankii_ (_clothing doesn't indicate whether an NPC is melee or ranged, however, is it for cosmetic variety at this stage_)
 
--The game is aiming to run as a VR game, so all assets are low poly (max budget 10 000 per model - inc. clothing)
+-Stylisation - the NPCs are human in appearance and have 'typical' human proportions, with exception to the head/neck which is a lightbulb 
+
+-The game is planned to run as a VR game, so all assets are low poly (max budget 10 000 per model - inc. clothing)
 
 -In saying that, the style of the game is deliberately low poly and blocky
 
@@ -15,24 +17,41 @@ _For Example_
 * 1.mb
 * 16-Jacket.mb
 
-The description tag is just to highlight when an iterative save is 'imporant'. For example, when a new key feature is being worked on. This is supposed to easily identify what stage each iterative save is up to, rather than just a list of numbers.
+The description tag is just to highlight when an iterative save is 'impotant' in some way. One such example when a new key feature is being worked on. This is supposed to easily identify what stage each iterative save is up to, rather than just a list of numbers. For the most part this is optional and for my own benefit. 
+
+Version 1 of the NPC model was only nicknamed "BaseModel.fbx". At the moment I haven't got a naming convention planned for any adapted or revised versions, though when it's decided it will be included here.  
 
 ***
 
-Assets within each Maya scene follow **_PascalCase _** formatting. Layers and Reference items include a _LYR, _Ref, or _Ref_LYR at the end to identify their purpose. 
+Assets within each Maya scene follow _**PascalCase**_ formatting. This is applicable to Groups, Subtools, Layers, Materials, and Image Planes (references). Groups, Layers and Reference items include a _GRP, _LYR, _Ref, or _Ref_LYR at the end to identify their purpose. 
+
 _For Example_
 * Reference items:
-  * YankiiTurnaround_Ref
+  * YankiiTurnaround_Ref _[an image plane in the scene]_
 * Layers:
   * Jacket_LYR
   * BaseModel_LYR
   * YankiiTurnaround_Ref_LYR
 * Subtools:
   * BaseModel
+* Groups:
+  * BaseModel_GRP
+  * Turnaroounds_Ref_GRP
+
+![MayaOutlinerNamingConvention](https://user-images.githubusercontent.com/102124248/166467389-83554683-baf4-4b24-821a-58cfd0a29d99.png) Groups, references and subtools
+
+![LayerNamingConvention](https://user-images.githubusercontent.com/102124248/166467126-d2ab7409-a9c3-427e-8125-f521babaf778.png) Layers
+
+
+
+Proper textures haven't been implimented to the Base Model at this point in time, however my placeholder/test materials receive the tag _Mat.
+
+_For Example_
+* StandinGlass_Mat
 
 
 # 2D Character References
-2D Character turnarounds for enemies designed by Jackson. Other references include real-human photos for proportion control.
+2D Character turnarounds for enemies designed by Jackson. Please see _2D Character Concept_ page for more information on that process. Other references include real-human photos for proportion control.
 
 Base character model
 ![Base](https://cdn.discordapp.com/attachments/953092025895485460/960732514207563776/Body_Ref_1_2.png)
@@ -43,7 +62,11 @@ Enemy NPC design 2 - Yakuza
 
 # 3D Model
 
-The base model is separated into 3 separate pieces: the main character body (inc. neck piece), lightbulb glass, lightbulb filament. This allows for simple modular changes - such as adding alt shapes for the lightbulb glass, which is a potential "stretch-goal" design for later in the game's polish stages. The glass and filament are separate from themselves to allow for other design decisions that could occur later in development - such as a broken glass-alt model for when the player kills enemies, for example. 
+The base model is separated into 3 separate pieces: the main character body (inc. neck piece), lightbulb glass, lightbulb filament. This allows for simple modular changes - such as adding alt shapes for the lightbulb glass, which is a potential "stretch-goal" design for later in the game's polish stages. The glass and filament are separate from themselves to allow for other design decisions that could occur later in development that, as it stands, we haven't specifically planned anything for - such as a broken glass alt-head for when the player kills enemies, for example. 
+
+The main character body and the neck connector piece of the lightbulb are considered one piece for this model as there were no intentions to change the design of the connector piece.
+
+I didn't handle rigging the model when it was completed as I have little skill in that area - it was passed on to Deklan once the base model was completed so he could apply the rig in Blender. As the NPCs don't have proper faces, the bones for the head rig are just to control its positioning and has no need to control things such as facial expressions. 
 
 ## Development Work in Progress, And Justifications
 ![WIP1](https://cdn.discordapp.com/attachments/960479039733260328/964408893893640262/unknown.png) ![WIP2](https://cdn.discordapp.com/attachments/960479039733260328/964415179368574976/unknown.png)
@@ -64,7 +87,26 @@ Hands:
 ![HandWireframe](https://cdn.discordapp.com/attachments/960479039733260328/965634509624213554/unknown.png)
 ![HandWireframePalm](https://cdn.discordapp.com/attachments/960479039733260328/965792312464666674/unknown.png)
 
-"Finished" Base 3D Model, ready for rigging:
+## "Finished" Base 3D Model, ready for rigging:
 
-![](https://cdn.discordapp.com/attachments/960479039733260328/965840906655793212/unknown.png)
+![FinalBaseModel](https://cdn.discordapp.com/attachments/960479039733260328/965840906655793212/unknown.png)
 Base Model Tris count: 2612
+
+## Planned Revisions
+Version 1 of the character model, which at the time of posting is the one currently in the game, will require somewhat minor adjustments made as we enter the polishing phase. Upon seeing the NPC model interacting in-game with the environment, it's clear the tall lightbulb following the original design is disproportionate to the environment - most notably with indoor locations and doorways that are built to a typical human scale. As both pieces of the lightbulb are separate pieces and designed to have replacement designs anyway this is as easy as scaling them down as is appropriate. 
+
+A list of revisions (that will likely grow at some stage):
+* Resize bulb/filament 
+
+## NPC Model Clothing _WIP_
+
+At this stage, two outfits have been designed and are ready to be modeled. At the time of writing, I am in progress with the first design, the Yankii.
+
+![YankiiOutfit](https://user-images.githubusercontent.com/102124248/166462418-aef5e64e-0ed3-4758-b22d-f8401f7c2299.png)
+_[Please note: at this stage the green material is just to show when the base model is accidentally clipping through the clothing and is just a visual tool]_
+
+So far, a lot of the outfit blockout is following the geometry and verticies already present in the base model and positioning them to create the broader shapes of each outfit piece. Once the blockout is completed, and I'm able to see what budget I'm left to work with, then I'll start adding secondary shapes and stylising the pieces. In the case of the Yankii model, it'll probably be seen in the rolled up sleeves and the baggy pants.
+
+Much of the finer details seen in the 2D concepts will be added in textures (buttons, pockets, etc)
+
+The clothing will be modeled separate to the base model and mostly independant to each other. This is in case any future NPC designs end up becoming variations of the preexisting designs - for example jacket lengths, open shirts under jackets instead of button up, etc. - so it can be as simple as adapting modular pieces.
