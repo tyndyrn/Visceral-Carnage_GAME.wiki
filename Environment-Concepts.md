@@ -36,7 +36,7 @@ Note: with the following levels, additional rooms were added after these sketche
 _Previous layout after discussion with Deklan_
 ![](https://cdn.discordapp.com/attachments/953100049905238056/963776224730169384/L1_Basement_3_floorplan_sketch.png)
 
-## Additional References ##
+## References ##
 The following image compilations were used for the level sketch overs. The majority of images are sourced from locations within Japan and Hong Kong, either collected from google maps or YouTube blogs. 
 
 **VIP Bar**
