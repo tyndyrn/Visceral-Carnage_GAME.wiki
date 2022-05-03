@@ -1,5 +1,31 @@
+The base character is modeled using Autodesk Maya, and rigged for Unreal Engine through Blender. 
+
+Stylistic decisions kept in mind for model:
+-Modular - All enemy characters use the same base model with clothing showing whether the enemy NPC is a Yakuza or Yankii (clothing doesn't indicate whether an NPC is melee or ranged, however)
+-The game is aiming to run as a VR game, so all assets are low poly (10 000 per model - inc. clothing)
+-In saying that, the style of the game is deliberately low poly and blocky
+
+# Naming Conventions
+Iterative save files use [_Number_]-[_description_ (_**optional**_)].mb
+_For Example_
+* 1.mb
+* 16-Jacket
+
+
+Assets within each Maya scene follow PascalCase formatting. Layers and Reference items include a _LYR, _Ref, or _Ref_LYR at the end to identify their purpose. 
+_For Example_
+* Reference items:
+  * YankiiTurnaround_Ref
+* Layers:
+  * Jacket_LYR
+  * BaseModel_LYR
+  * YankiiTurnaround_Ref_LYR
+* Subtools:
+  * BaseModel
+
+
 # 2D Character References
-2D Character turnarounds for enemies designed by Jackson
+2D Character turnarounds for enemies designed by Jackson. Other references include real-human photos for proportion control.
 
 Base character model
 ![Base](https://cdn.discordapp.com/attachments/953092025895485460/960732514207563776/Body_Ref_1_2.png)
@@ -10,7 +36,6 @@ Enemy NPC design 2 - Yakuza
 
 # 3D Model
 
-The base character is modeled using Autodesk Maya. I used a combination of Jackson's 2D enemy character references and real-human photos (for proportion control) while creating the model.
 The base model is separated into 3 separate pieces: the main character body (inc. neck piece), lightbulb glass, lightbulb filament. This allows for simple modular changes - such as adding alt shapes for the lightbulb glass, which is a potential "stretch-goal" design for later in the game's polish stages. I kept the glass and filament separate from themselves to allow for other design decisions that could occur later in development - such as a broken glass-alt model for when the player kills enemies, for example. 
 
 ## Development Work in Progress
