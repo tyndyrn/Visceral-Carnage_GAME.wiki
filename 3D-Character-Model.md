@@ -68,8 +68,11 @@ The main character body and the neck connector piece of the lightbulb are consid
 
 I didn't handle rigging the model when it was completed as I have little skill in that area - it was passed on to Deklan once the base model was completed so he could apply the rig in Blender. As the NPCs don't have proper faces, the bones for the head rig are just to control its positioning and has no need to control things such as facial expressions. 
 
-## Development Work in Progress, And Justifications
+## Development Work in Progress, And Justifications (WIP)
 ![WIP1](https://cdn.discordapp.com/attachments/960479039733260328/964408893893640262/unknown.png) ![WIP2](https://cdn.discordapp.com/attachments/960479039733260328/964415179368574976/unknown.png)
+
+
+![ModellingTutElbow](https://user-images.githubusercontent.com/102124248/166471605-3d7fda70-0202-4ab7-ab6e-80a89aba9a4a.png)
 
 ### Hands
 
