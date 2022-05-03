@@ -46,4 +46,6 @@ The following image compilations were used for the level sketch overs. The major
 ![](https://cdn.discordapp.com/attachments/953100049905238056/963774884968820756/outside_50.png)
 
 **Narrow Alley ways**
+The images attached are screenshots from a youtube video: https://www.youtube.com/watch?v=2eCzKFG66Mo
+I was predominately focused on the structures and objects that littered the narrow streets that aren't easily accessible through google maps.
 ![](https://cdn.discordapp.com/attachments/953100049905238056/968341091139080232/ref_streetNarrow.png)
