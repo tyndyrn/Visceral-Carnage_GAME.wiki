@@ -36,8 +36,8 @@ Note: with the following levels, additional rooms were added after these sketche
 _Previous layout after discussion with Deklan_
 ![](https://cdn.discordapp.com/attachments/953100049905238056/963776224730169384/L1_Basement_3_floorplan_sketch.png)
 
-##Additional References##
-The following image compilations were used for the level sketch overs. The majority of images are sourced from locations within Japan and Hong Kong; with google maps used to navigate streets.
+## Additional References ##
+The following image compilations were used for the level sketch overs. The majority of images are sourced from locations within Japan and Hong Kong, either collected from google maps or YouTube blogs. 
 
 **VIP Bar**
 ![](https://cdn.discordapp.com/attachments/953100049905238056/968341887029231636/ref_interiorBar.png)
@@ -47,7 +47,7 @@ The following image compilations were used for the level sketch overs. The major
 
 **Narrow Alley ways**
 
-The images attached are screenshots from a youtube video: 
+The images attached are screenshots from a YouTube blog video: 
 https://www.youtube.com/watch?v=2eCzKFG66Mo
 I was predominately focused on the structures and objects that littered the narrow streets that aren't easily accessible through google maps.
 ![](https://cdn.discordapp.com/attachments/953100049905238056/968341091139080232/ref_streetNarrow.png)
