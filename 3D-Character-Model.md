@@ -4,7 +4,7 @@ The base character is modeled using Autodesk Maya, and rigged for Unreal Engine 
 
 -Modular - All enemy characters use the same base model with clothing showing whether the enemy NPC is a _Yakuza_ or _Yankii_ (_clothing doesn't indicate whether an NPC is melee or ranged, however, is it for cosmetic variety at this stage_)
 
--Stylisation - the NPCs are human in appearance and have 'typical' human proportions, with exception to the head/neck which is a lightbulb 
+-Stylisation - the characters within the game universe are human in appearance and have 'typical' human proportions, with exception to the head/neck which is a lightbulb 
 
 -The game is planned to run as a VR game, so all assets are low poly (max budget 10 000 per model - inc. clothing)
 
@@ -19,7 +19,7 @@ _For Example_
 
 The description tag is just to highlight when an iterative save is 'impotant' in some way. One such example when a new key feature is being worked on. This is supposed to easily identify what stage each iterative save is up to, rather than just a list of numbers. For the most part this is optional and for my own benefit. 
 
-Version 1 of the NPC model was only nicknamed "BaseModel.fbx". At the moment I haven't got a naming convention planned for any adapted or revised versions, though when it's decided it will be included here.  
+Version 1 of the NPC model was only nicknamed "BaseModel.fbx". At the moment there isn't a naming convention planned to show any adapted or revised versions, though when it's decided it will be included here.  
 
 ***
 
@@ -44,14 +44,14 @@ _For Example_
 
 
 
-Proper textures haven't been implimented to the Base Model at this point in time, however my placeholder/test materials receive the tag _Mat.
+Proper textures haven't been implimented to the Base Model at this point in time, however any placeholder/test materials receive the tag _Mat.
 
 _For Example_
 * StandinGlass_Mat
 
 
 # 2D Character References
-2D Character turnarounds for enemies designed by Jackson. Please see _2D Character Concept_ page for more information on that process. Other references include real-human photos for proportion control.
+2D Character turnarounds for enemies designed by Jackson. Please see _2D Character Concept_ page for more information on that process. Other references include real-human photos for proportion control, and for the clothing, various references of suits, pants, and jackets.
 
 Base character model
 ![Base](https://cdn.discordapp.com/attachments/953092025895485460/960732514207563776/Body_Ref_1_2.png)
@@ -68,11 +68,20 @@ The main character body and the neck connector piece of the lightbulb are consid
 
 I didn't handle rigging the model when it was completed as I have little skill in that area - it was passed on to Deklan once the base model was completed so he could apply the rig in Blender. As the NPCs don't have proper faces, the bones for the head rig are just to control its positioning and has no need to control things such as facial expressions. 
 
-## Development Work in Progress, And Justifications (WIP)
+## Development Work in Progress And Notes
+
 ![WIP1](https://cdn.discordapp.com/attachments/960479039733260328/964408893893640262/unknown.png) ![WIP2](https://cdn.discordapp.com/attachments/960479039733260328/964415179368574976/unknown.png)
 
+![WIP3](https://user-images.githubusercontent.com/102124248/166939089-a6f41180-e8bb-43bd-ac60-b54fd849dd8a.png)
+
+
+The elbows have extra edges inserted to limit deformations caused by the rig moving the character, while still preserving the blocky look of the character. These edges define the shapes of the inner elbow and what would be the elbow bone. So far, at least one design has the model’s elbows visible so the base mesh needed the extra detail to prevent it from deforming. Below is the step-by-step setup, and how it was implimented to the base mesh. The edges are softened around the elbow, with the inner elbow line remaining solid to preserve a distinct separation. 
+This detail was skipped for the knees, however, as they will remain covered by pants in all iterations and a similar setup will be added to the knees/back of the knees of any bottoms.
 
 ![ModellingTutElbow](https://user-images.githubusercontent.com/102124248/166471605-3d7fda70-0202-4ab7-ab6e-80a89aba9a4a.png)
+![ModellingActualElbow](https://user-images.githubusercontent.com/102124248/166933748-9daa8de1-132e-4ac1-85d1-6bc48a307a8b.png)
+
+
 
 ### Hands
 
@@ -82,13 +91,17 @@ This decision was made for several reasons. The first was a stylistic choice - t
 
 It was initially suggested merging all the fingers together and leaving the thumb separate, and as a team we went back and forth discussing versions of this idea and eventually decided on leaving the thumb and index finger separate and merging the middle-ring-pinky fingers together. The thought process behind this was to give the model the ability to hold certain objects (for example, guns) that would require the index finger moving independently to the rest of the hand. After some thought and playing around with the new look for the hands, the pinky was also it's own piece to make the stylised hand appear more deliberate and less mitten-like, and also giving the freedom to move the pinky separately in animations if desired.
 
+Like the elbows, the inner joints of the fingers are given extra polys prevent deformation when they bend. 
+
 ## Closeups
 
 Hands:
 
 ![Hand](https://cdn.discordapp.com/attachments/953100116724699186/965589444252029038/unknown.png)
 ![HandWireframe](https://cdn.discordapp.com/attachments/960479039733260328/965634509624213554/unknown.png)
-![HandWireframePalm](https://cdn.discordapp.com/attachments/960479039733260328/965792312464666674/unknown.png)
+![HandWireframePalm](https://user-images.githubusercontent.com/102124248/166934310-27b6df1e-1746-408c-b056-3723cae752c9.png)
+
+
 
 ## "Finished" Base 3D Model, ready for rigging:
 
@@ -110,6 +123,6 @@ _[Please note: at this stage the green material is just to show when the base mo
 
 So far, a lot of the outfit blockout is following the geometry and verticies already present in the base model and positioning them to create the broader shapes of each outfit piece. Once the blockout is completed, and I'm able to see what budget I'm left to work with, then I'll start adding secondary shapes and stylising the pieces. In the case of the Yankii model, it'll probably be seen in the rolled up sleeves and the baggy pants.
 
-Much of the finer details seen in the 2D concepts will be added in textures (buttons, pockets, etc)
+Much of the finer details seen in the 2D concepts will be added in textures (buttons, pockets, etc). The shoes will effectively be the base model's feet and details will be added in textures.
 
 The clothing will be modeled separate to the base model and mostly independant to each other. This is in case any future NPC designs end up becoming variations of the preexisting designs - for example jacket lengths, open shirts under jackets instead of button up, etc. - so it can be as simple as adapting modular pieces.
