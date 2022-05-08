@@ -70,9 +70,13 @@ _Previous layout after discussion with Deklan_
 The following image compilations are additional "moodboards" for detailing the level layout. The majority of images are sourced from locations within Japan and Hong Kong, either collected from google maps or YouTube blogs. 
 
 **VIP Bar**
+
+Looking at VIP bars that are small and intimate, particularly hostess clubs that specialize in entertaining guests with conversation. Atmospheric lighting with most lighting directed towards the ceiling and above the shelves that contain assorted quality liquor. No beer on tap. Seating looks plush and inviting.
 ![](https://cdn.discordapp.com/attachments/953100049905238056/968341887029231636/ref_interiorBar.png)
 
 **Street aesthetics**
+
+Mainly considered streets that featured shop fronts and had sign posts displayed on the sides of buildings. Bins were also made note of for the side alley which is off the street leading to the hideout. Vending machines are a common sight in Japan and would make good space decoration. Most of these images were taken while navigating google maps and unfortunately are taken during the daytime. 
 ![](https://cdn.discordapp.com/attachments/953100049905238056/972817007953182750/Enviro_Moodboard_Street25.png)
 
 **Narrow Alley ways**
