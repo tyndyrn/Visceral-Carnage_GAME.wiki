@@ -60,3 +60,15 @@ Then for the door, I would make a cube that is the height and width of what I wa
 Then after that I would make doors, add clutter props to the building such as vents, fans, rubbish, etc.
 
 The entire process is making sure you work on each face of the building and adding clean geometry as you go, Really it's just looping, extruding and, beveling. I also make sure to have each floor be their own object purely to make them modular so if you decide to change one feature you don't have to delete and work around other geometry.
+
+# "Finished" work with these methods
+All the work here are Alpha version / early versions of what these buildings are meant to look like, every building made has been made with the following methods above. Other than just modeling the base buildings it's important to add visual clutter and variety to make your model more interesting and appealing than something with just copy paste details. I've made multiple versions of the same object from the single object, Added bits and pieces hanging off parts of the building all in the name of visual clutter. While these pieces are still Work in Progress its important to see the base of the work before getting to the super polished and detailed version.
+
+![1](https://user-images.githubusercontent.com/103009996/167280900-173f563e-c4f1-4f4a-903e-19381deb06f7.PNG)
+
+
+![2](https://user-images.githubusercontent.com/103009996/167280904-c7dcdef8-f5ed-47b2-971e-1957bcbee4e5.PNG)
+
+
+![3](https://user-images.githubusercontent.com/103009996/167280906-c69c5a7b-7840-4e2e-9002-6385ee446aa8.PNG)
+
