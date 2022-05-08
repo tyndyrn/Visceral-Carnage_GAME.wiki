@@ -5,7 +5,7 @@ Overall mood board for the environmental aesthetics of the game.
 [Pinterest Board](https://www.pinterest.com.au/huelik/vc-enviro/?invite_code=bcb7c9d856f846bca35bc983d1b30b52&sender=635148491106304119) for additional visuals. Note: Pachinko rooms are predominately for Stretch Level 2; Warehouse and Grow Rooms for Stretch Level 3
 
 ## General Description ##
-The key visual aesthetics for Visceral Carnage are dark, gritty streets, neon-lights and the underground nightlife within a 1980s Tokyo/Hong Kong city setting. A few images represent key areas in the originally 3 planned levels – a VIP bar and gang hideout; pachinko bar and; warehouse. For the sake of the demo, only the gang hideout with an attached VIP bar will be focused on and showcased. All three levels will share the same visual theme of a night time infiltration of an area inhabited with “thugs” and removing them using the objects available on the level. The key game influences are Hotline Miami and Yakuza 0 which deal with “underground” societies.
+Visceral Carnage has the visual aesthetics of the PlaySation1 with low polygon models and pixelated textures. The game inspirations are Hotline Miami and Yakuza 0 with the game play and setting theme influencing the design correspondingly. The key visual themes for Visceral Carnage are dark, gritty streets with contrasting neon-lights and vibes of the underground nightlife within a 1980s Tokyo/Hong Kong city setting. A few images represent key areas in the originally 3 planned levels – a VIP bar and gang hideout; pachinko bar and; warehouse. For the sake of the demo, only the gang hideout with an attached VIP bar will be focused on and showcased. All three levels will share the same visual theme of a night time infiltration of an area inhabited with “thugs” and removing them using the objects available on the level. The key game influences are Hotline Miami and Yakuza 0 which deal with “underground” societies.
 
 # Concept art #
 tbc
@@ -43,16 +43,19 @@ Note: with the following levels, Deklan created additional rooms and populated w
 
 **Ground level with living space**
 
+The ground level of the gang hideout features an entry way (based on a typical Asian entrance way for people to place their shoes) leading into the main living area, with seating and table. A small kitchen area is partially partitioned off with another room attached which can be used as a security room (computers, safe, cabinets hiding the goods). The living room has two entry points into the hallway via the door opposite the ground floor entrance and a doorway linked to the kitchen. The hallway leads to another room which has a staircase to the basement level. This room is currently for storage i.e. boxes, etc.
 ![](https://cdn.discordapp.com/attachments/953100049905238056/964138096318877766/L1_Ground_1_floorplan_sketch.png)
 
 **Basement with VIP bar**
+
+The basement has the VIP bar room with plush seating, chairs and a long table with the wall behind it displaying deep timber shelves of liquor bottles and glasses, held in place behind glass windows. These shelves, bottles and windows can be represented as flat textures as players will not be able to interact with them. This room is based on Japanese bars and hostess clubs with an emphasis on it being low lit, intimate and luxurious. Tables with be decorated with ash trays, glasses and bottles that players can interact with. 
 ![](https://cdn.discordapp.com/attachments/953100049905238056/964093340293423204/L1_Basement_3_floorplan_sketch2.png)
 
 _Previous layout after discussion with Deklan_
 ![](https://cdn.discordapp.com/attachments/953100049905238056/963776224730169384/L1_Basement_3_floorplan_sketch.png)
 
 ## References ##
-The following image compilations were used for the level sketch overs. The majority of images are sourced from locations within Japan and Hong Kong, either collected from google maps or YouTube blogs. 
+The following image compilations are additional "moodboards" for detailing the level layout. The majority of images are sourced from locations within Japan and Hong Kong, either collected from google maps or YouTube blogs. 
 
 **VIP Bar**
 ![](https://cdn.discordapp.com/attachments/953100049905238056/968341887029231636/ref_interiorBar.png)
