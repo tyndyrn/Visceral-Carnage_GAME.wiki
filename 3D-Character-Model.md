@@ -8,7 +8,7 @@ The base character is modeled using Autodesk Maya, and rigged for Unreal Engine 
 
 -The game is planned to run as a VR game, so all assets are low poly (max budget 10 000 per model - inc. clothing)
 
--In saying that, the style of the game is deliberately low poly and blocky
+-In saying that, the style of the game is intentionally low poly and blocky
 
 # Naming Conventions
 Iterative save files use [_Number_]-[_description_ (_**optional**_)].mb
@@ -17,7 +17,7 @@ _For Example_
 * 1.mb
 * 16-Jacket.mb
 
-The description tag is just to highlight when an iterative save is 'impotant' in some way. One such example when a new key feature is being worked on. This is supposed to easily identify what stage each iterative save is up to, rather than just a list of numbers. For the most part this is optional and for my own benefit. 
+The description tag is just to highlight when an iterative save is 'important' in some way. One such example when a new key feature is being worked on. This is supposed to easily identify what stage each iterative save is up to, rather than just a list of numbers. For the most part this is optional and for my own benefit. 
 
 Version 1 of the NPC model was only nicknamed "BaseModel.fbx". At the moment there isn't a naming convention planned to show any adapted or revised versions, though when it's decided it will be included here.  
 
@@ -36,7 +36,7 @@ _For Example_
   * BaseModel
 * Groups:
   * BaseModel_GRP
-  * Turnaroounds_Ref_GRP
+  * Turnarounds_Ref_GRP
 
 ![MayaOutlinerNamingConvention](https://user-images.githubusercontent.com/102124248/166467389-83554683-baf4-4b24-821a-58cfd0a29d99.png) Groups, references and subtools
 
@@ -93,7 +93,7 @@ This decision was made for several reasons. The first was a stylistic choice - t
 
 It was initially suggested merging all the fingers together and leaving the thumb separate, and as a team we went back and forth discussing versions of this idea and eventually decided on leaving the thumb and index finger separate and merging the middle-ring-pinky fingers together. The thought process behind this was to give the model the ability to hold certain objects (for example, guns) that would require the index finger moving independently to the rest of the hand. After some thought and playing around with the new look for the hands, the pinky was also it's own piece to make the stylised hand appear more deliberate and less mitten-like, and also giving the freedom to move the pinky separately in animations if desired.
 
-Like the elbows, the inner joints of the fingers are given extra polys prevent deformation when they bend. 
+Like the elbows, the inner joints of the fingers are given extra polys prevent deformation when they bend. This extra detail was added because in the initial planning, the player's hands were going to reuse the hands from the base model.
 
 ## Closeups
 
@@ -107,11 +107,14 @@ Hands:
 
 ## "Finished" Base 3D Model, ready for rigging:
 
-![FinalBaseModel](https://cdn.discordapp.com/attachments/960479039733260328/965840906655793212/unknown.png)
+![FinalBaseModelFront](https://cdn.discordapp.com/attachments/960479039733260328/965840906655793212/unknown.png)
+![FinalBaseModelSide](https://user-images.githubusercontent.com/102124248/167293238-f107a094-cc9d-41d1-8d49-3e7e873dd8a2.png)
+![FinalBaseModelBack](https://user-images.githubusercontent.com/102124248/167293115-1f6cbb54-fb85-4b4e-8492-ac4f85b2772b.png)
+
 Base Model Tris count: 2612
 
 ## Planned Revisions
-Version 1 of the character model, which at the time of posting is the one currently in the game, will require somewhat minor adjustments made as we enter the polishing phase. Upon seeing the NPC model interacting in-game with the environment, it's clear the tall lightbulb following the original design is disproportionate to the environment - most notably with indoor locations and doorways that are built to a typical human scale. As both pieces of the lightbulb are separate pieces and designed to have replacement designs anyway this is as easy as scaling them down as is appropriate. 
+Version 1 of the character model, which at the time of posting is the one currently in the game, will require somewhat minor adjustments made as we enter the polishing phase. Upon seeing the NPC model interacting in-game with the environment, it's clear the tall lightbulb following the original design turnaround is disproportionate to the environment - most notably with indoor locations and doorways that are built to a typical human scale. This makes the model look disproportionate and somewhat cartoonish. As both pieces of the lightbulb are separate pieces and designed to have replacement designs anyway this is as easy as scaling them down as is appropriate. 
 
 A list of revisions (that will likely grow at some stage):
 * Resize bulb/filament 
@@ -123,8 +126,8 @@ At this stage, two outfits have been designed and are ready to be modeled. At th
 ![YankiiOutfit](https://user-images.githubusercontent.com/102124248/166462418-aef5e64e-0ed3-4758-b22d-f8401f7c2299.png)
 _[Please note: at this stage the green material is just to show when the base model is accidentally clipping through the clothing and is just a visual tool]_
 
-So far, a lot of the outfit blockout is following the geometry and verticies already present in the base model and positioning them to create the broader shapes of each outfit piece. Once the blockout is completed, and I'm able to see what budget I'm left to work with, then I'll start adding secondary shapes and stylising the pieces. In the case of the Yankii model, it'll probably be seen in the rolled up sleeves and the baggy pants.
+So far, a lot of the outfit blockout is following the geometry and vertices already present in the base model and positioning them to create the broader shapes of each outfit piece. Once the blockout is completed, and I'm able to see what budget I'm left to work with, then I'll start adding secondary shapes and stylising the pieces. In the case of the Yankii model, it'll probably be seen in the rolled up sleeves and the baggy pants.
 
 Much of the finer details seen in the 2D concepts will be added in textures (buttons, pockets, etc). The shoes will effectively be the base model's feet and details will be added in textures.
 
-The clothing will be modeled separate to the base model and mostly independant to each other. This is in case any future NPC designs end up becoming variations of the preexisting designs - for example jacket lengths, open shirts under jackets instead of button up, etc. - so it can be as simple as adapting modular pieces.
+The clothing will be modeled separate to the base model and mostly independent to each other. This is in case any future NPC designs end up becoming variations of the preexisting designs - for example jacket lengths, open shirts under jackets instead of button up, etc. - so it can be as simple as adapting modular pieces.
