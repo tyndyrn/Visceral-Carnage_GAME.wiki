@@ -51,7 +51,7 @@ _For Example_
 
 
 # 2D Character References
-2D Character turnarounds for enemies designed by Jackson. Please see _2D Character Concept_ page for more information on that process. Other references include real-human photos for proportion control, and for the clothing, various references of suits, pants, and jackets.
+2D Character turnarounds for enemies designed by Jackson. Please see _[2D Character Concept](https://github.com/Accident-Prone/Visceral-Carnage_GAME/wiki/2D-Character-Concepting)_ page for more information on that process. Other references include real-human photos for proportion control, and for the clothing, various references of suits, pants, and jackets.
 
 Base character model
 ![Base](https://cdn.discordapp.com/attachments/953092025895485460/960732514207563776/Body_Ref_1_2.png)
@@ -75,8 +75,8 @@ I didn't handle rigging the model when it was completed as I have little skill i
 ![WIP3](https://user-images.githubusercontent.com/102124248/166939089-a6f41180-e8bb-43bd-ac60-b54fd849dd8a.png)
 
 
-The elbows have extra edges inserted to limit deformations caused by the rig moving the character, while still preserving the blocky look of the character. These edges define the shapes of the inner elbow and what would be the elbow bone. So far, at least one design has the model’s elbows visible so the base mesh needed the extra detail to prevent it from deforming. Below is the step-by-step setup, and how it was implimented to the base mesh. The edges are softened around the elbow, with the inner elbow line remaining solid to preserve a distinct separation. 
-This detail was skipped for the knees, however, as they will remain covered by pants in all iterations and a similar setup will be added to the knees/back of the knees of any bottoms.
+The elbows have extra edges inserted to limit deformations caused by the rig moving the character, while still preserving the blocky look of the character. These edges define the shapes of the inner elbow and what would be the elbow bone. So far, at least one design has the model’s elbows visible so the base mesh needed the extra detail to prevent it from deforming. Below is the step-by-step setup guide I used, and how it was implemented to the actual base mesh. The edges are softened around the elbow, with the inner elbow line remaining solid to preserve a distinct separation. 
+This detail was skipped for the knees, however, as they will remain covered by pants in all iterations and a similar setup will be added to the knees/back of the knees of any bottoms the models are wearing.
 
 ![ModellingTutElbow](https://user-images.githubusercontent.com/102124248/166471605-3d7fda70-0202-4ab7-ab6e-80a89aba9a4a.png)
 ![ModellingActualElbow](https://user-images.githubusercontent.com/102124248/166933748-9daa8de1-132e-4ac1-85d1-6bc48a307a8b.png)
