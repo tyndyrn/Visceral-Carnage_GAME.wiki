@@ -5,3 +5,8 @@ Below is an example of a simple blueprint used in Visceral Carnage. This bluepri
 ![image](https://user-images.githubusercontent.com/48279457/167301716-4903cb98-6417-4c40-b5ee-22539c2313d9.png)
 How it works is when the event Game Over is called, the game is paused, then a Widget (UI element) called FPSGame Over Menu is created for the player, adds it to the player screen then shows the mouse cursor.
 
+## Widgets
+Widgets are Unreal's version of Unity's Canvas. However, a separate window is created for you to be able to edit the widget. Below is what the VR Game Over Menu widget looks like in the designer view. Below that is the 'graph' (blueprint) view. 
+![image](https://user-images.githubusercontent.com/48279457/167301970-199db6b7-48af-4ccc-b7d3-209f9f3c8126.png)
+![image](https://user-images.githubusercontent.com/48279457/167302037-dd58aea6-5d30-4457-b50b-2bcb26750c5c.png)
+
