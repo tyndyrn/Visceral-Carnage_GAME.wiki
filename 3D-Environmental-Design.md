@@ -13,7 +13,7 @@ After deciding on what building to make I then need to make sure whether or not 
 ***
 
 
-# Method A:
+# Method A: Interiors
 _This Method is used to create buildings that have interiors, once I have made the interior I would then use Method B to do the exterior._
 
 I start with a plane and size it up to be the desired width, length and size. I then loop cut along the plane to create the rooms I need, once I've made the rooms I want I then select the faces of the rooms and then inset by the desired thickness of the wall.
@@ -38,7 +38,7 @@ After this process you are left with the first floor to the building you want, j
 ***
 
 
-# Method B:
+# Method B: Exteriors
 _This Method is used to create buildings that only have exteriors but these techniques also applies to just creating exterior features to buildings._
 
 I start with a cube and stretch it out to the length, width and height I would want the first floor to be. Because this is meant to be a store front with a door to the right and a window to the left I add a single loop cut and move it to move more to the right.
