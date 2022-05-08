@@ -80,6 +80,7 @@ Mainly considered streets that featured shop fronts and had sign posts displayed
 ![](https://cdn.discordapp.com/attachments/953100049905238056/972817007953182750/Enviro_Moodboard_Street25.png)
 
 **Narrow Alley ways**
+
 The images attached are screenshots from a YouTube blog video: 
 https://www.youtube.com/watch?v=2eCzKFG66Mo
 I was predominately focused on the structures and objects that littered the narrow streets that aren't easily accessible through google maps.
