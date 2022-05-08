@@ -16,23 +16,23 @@ After deciding on what building to make I then need to make sure whether or not 
 # Method A:
 _This Method is used to create buildings that have interiors, once I have made the interior I would then use Method B to do the exterior._
 
-I start with a plane and size it up to be the desired width, length and size. 
+I start with a plane and size it up to be the desired width, length and size. I then loop cut along the plane to create the rooms I need, once I've made the rooms I want I then select the faces of the rooms and then inset by the desired thickness of the wall.
+![1](https://user-images.githubusercontent.com/103009996/167280593-77058e28-770d-4b08-b91f-3b082c392e98.PNG)
 
-I then loop cut along the plane to create the rooms I need, once I've made the rooms I want i then select the faces of the rooms and then inset by the desired thickness of the wall.
 
-After that I use the knife tool to cut a straight line between two vertexes that cant be inset.
+After that I use the knife tool to cut a straight line between two vertexes that cant be inset, Clean the mesh up to be easier to work on since we want to avoid any geometry that will cause issues later such as the corners closest to the area we just had to use the knife tool on.
+![2](https://user-images.githubusercontent.com/103009996/167280599-1373c6e1-adae-490d-9ba5-555d0fba75db.PNG)
 
-After that I then extrude the entire plane on the Z axis to create the thickness of the floor
 
-I also then select all the wall faces and extrude along the Z axis to then have a wall at any height I want.
+After that I then extrude the entire plane on the Z axis to create the thickness of the floor. I also then select all the wall faces and extrude along the Z axis to then have a wall at any height I want. To make it easier to add door holes and to unwrap I then select the faces of the wall and split them from the floor so we then have two objects.
+![3](https://user-images.githubusercontent.com/103009996/167280601-2ec438ca-4897-4b9e-8852-f5dea9335b3c.PNG)
 
-To make it easier to add door holes and to unwrap I then select the faces of the wall and split them from the floor so we then have two objects.
 
-I then create a single cube at the height I would like for doors and then duplicate and slide them through the wall in places where I need so I can boolean them and create a cut in the wall.
+I then create a single cube at the height I would like for doors and then duplicate and slide them through the wall in places where I need so I can boolean difference them and create a cut in the wall. After the boolean operation I make sure to clean the mesh to remove any ngons and any mistakes that may of been made.
+![4](https://user-images.githubusercontent.com/103009996/167280605-8ab4faea-657f-4dfc-a591-aa59415e4be9.PNG)
 
-After the boolean operation I make sure to clean the mesh to remove any ngons and any mistakes that may of been made.
 
-After this process you are left with the first floor to the building you want, just repeat the process if you want to add multiple floors.
+After this process you are left with the first floor to the building you want, just repeat the process if you want to add multiple floors. This process is mainly how I do interiors but I tend to alter and slightly deviate from this method if I'm going up against something unique like cave interiors where i would mainly work with individual objects rather than entire meshes like this.
 
 
 ***
