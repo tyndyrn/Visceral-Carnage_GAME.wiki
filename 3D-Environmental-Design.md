@@ -8,6 +8,10 @@ Once I receive the draw over of the buildings which is essentially what I'm tryi
 
 After deciding on what building to make I then need to make sure whether or not the building I'm working on is meant to be enterable, if so then I use Method A, If not I use method B
 
+
+***
+
+
 Method A:
 I start with a plane and size it up to be the desired width, length and size. 
 
@@ -28,6 +32,7 @@ After the boolean operation I make sure to clean the mesh to remove any ngons an
 After this process you are left with the first floor to the building you want, just repeat the process if you want to add multiple floors.
 
 
+***
+
+
 Method B:
-
-
