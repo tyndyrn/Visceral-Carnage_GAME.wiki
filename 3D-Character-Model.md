@@ -108,8 +108,8 @@ Hands:
 ## "Finished" Base 3D Model, ready for rigging:
 
 ![FinalBaseModelFront](https://cdn.discordapp.com/attachments/960479039733260328/965840906655793212/unknown.png)
-![FinalBaseModelSide](https://user-images.githubusercontent.com/102124248/167293238-f107a094-cc9d-41d1-8d49-3e7e873dd8a2.png)
-![FinalBaseModelBack](https://user-images.githubusercontent.com/102124248/167293115-1f6cbb54-fb85-4b4e-8492-ac4f85b2772b.png)
+![FinalBaseModelAngles](https://user-images.githubusercontent.com/102124248/167293526-2d36457c-f16f-4bd3-a8e7-3cb769531183.png)
+
 
 Base Model Tris count: 2612
 
