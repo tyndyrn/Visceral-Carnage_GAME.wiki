@@ -13,3 +13,21 @@ I start with a plane and size it up to be the desired width, length and size.
 
 I then loop cut along the plane to create the rooms I need, once I've made the rooms I want i then select the faces of the rooms and then inset by the desired thickness of the wall.
 
+After that I use the knife tool to cut a straight line between two vertexes that cant be inset.
+
+After that I then extrude the entire plane on the Z axis to create the thickness of the floor
+
+I also then select all the wall faces and extrude along the Z axis to then have a wall at any height I want.
+
+To make it easier to add door holes and to unwrap I then select the faces of the wall and split them from the floor so we then have two objects.
+
+I then create a single cube at the height I would like for doors and then duplicate and slide them through the wall in places where I need so I can boolean them and create a cut in the wall.
+
+After the boolean operation I make sure to clean the mesh to remove any ngons and any mistakes that may of been made.
+
+After this process you are left with the first floor to the building you want, just repeat the process if you want to add multiple floors.
+
+
+Method B:
+
+
