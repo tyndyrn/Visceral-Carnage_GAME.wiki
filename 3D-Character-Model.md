@@ -53,12 +53,7 @@ _For Example_
 # 2D Character References
 2D Character turnarounds for enemies designed by Jackson. Please see _[2D Character Concept](https://github.com/Accident-Prone/Visceral-Carnage_GAME/wiki/2D-Character-Concepting)_ page for more information on that process. Other references include real-human photos for proportion control, and for the clothing, various references of suits, pants, and jackets.
 
-Base character model
-![Base](https://cdn.discordapp.com/attachments/953092025895485460/960732514207563776/Body_Ref_1_2.png)
-Enemy NPC design 1 - Yankii
-![Yankii](https://cdn.discordapp.com/attachments/953092025895485460/960732513851031592/Clothing_Ref_1_2.png)
-Enemy NPC design 2 - Yakuza
-![Yakuza](https://cdn.discordapp.com/attachments/953092025895485460/960745486468386856/Clothing_Ref_2_2.png)
+![CharacterReferences](https://user-images.githubusercontent.com/102124248/167293797-9439deac-cd9b-43ea-9b9f-0a98ff0e027f.png)
 
 # 3D Model
 
