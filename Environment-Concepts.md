@@ -19,7 +19,7 @@ The following is a portion of the final moodboard with the warehouse aspect remo
 ![](https://cdn.discordapp.com/attachments/953284373803860038/957961058277003304/VC_enviro_moodboard_resize.png)
 
 
-## Sketches ##
+## Level Layout Sketches ##
 The following are sketches showing the external design of the buildings and layout of large objects within the rooms of the gang's hideout. The base level block-out was provided by Deklan with the overall level designed by Deklan and Phoebe. Screenshots of the block out were taken by myself after pulling the level apart in Maya to get a better view for the sketch out. The sketches are open to interpretation due to scale differences between the actual model and my understanding of the scale within a 2D plane.
 
 Research and references compiled for the street and bar layout are attached below.
