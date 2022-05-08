@@ -1,3 +1,4 @@
+# Introduction
 This is just a quick run down on my process for making the environments, the techniques I speak about here is how I create my building models and can be applied to many different workflows.
 
 After working on the top down concept of the level with Phoebe; I start thinking about how these would look in 3D, for this I would look at reference material such as photos of buildings and the environment which Kris had already compiled.
@@ -12,7 +13,9 @@ After deciding on what building to make I then need to make sure whether or not 
 ***
 
 
-Method A:
+# Method A:
+_This Method is used to create buildings that have interiors, once I have made the interior I would then use Method B to do the exterior._
+
 I start with a plane and size it up to be the desired width, length and size. 
 
 I then loop cut along the plane to create the rooms I need, once I've made the rooms I want i then select the faces of the rooms and then inset by the desired thickness of the wall.
@@ -35,4 +38,23 @@ After this process you are left with the first floor to the building you want, j
 ***
 
 
-Method B:
+# Method B:
+_This Method is used to create buildings that only have exteriors but these techniques also applies to just creating exterior features to buildings._
+
+I start with a cube and stretch it out to the length, width and height I would want the first floor to be.
+
+Because this is meant to be a store front with a door to the right and a window to the left I add a single loop cut and move it to move more to the right.
+
+I then would inset the bigger part of the meshes face to size it down and create the height and length of the window.
+
+I then add two loop cuts to the window and position them where I want the supports to be.
+
+I then select each loop cut and bevel to give them thickness.
+
+Select each face and then extrude into the building.
+
+Then for the door, I would make a cube that is the height and width of what I want and then boolean difference into the building to create the door hole and make sure to clean the mesh afterwards.
+
+Then after that I would make doors, add clutter props to the building such as vents, fans, rubbish, etc.
+
+The entire process is making sure you work on each face of the building and adding clean geometry as you go, Really it's just looping, extruding and, beveling. I also make sure to have each floor be their own object purely to make them modular so if you decide to change one feature you don't have to delete and work around other geometry.
