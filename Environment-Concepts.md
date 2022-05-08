@@ -11,10 +11,18 @@ Visceral Carnage has the visual aesthetics of the PlaySation1 with low polygon m
 tbc
 
 # Level 1 Concepting #
+
+## MoodBoard ##
+
+The following is a portion of the final moodboard with the warehouse aspect removed since it plays no part in the first level. 
+
+![](https://cdn.discordapp.com/attachments/953284373803860038/957961058277003304/VC_enviro_moodboard_resize.png)
+
+
 ## Sketches ##
 The following are sketches showing the external design of the buildings and layout of large objects within the rooms of the gang's hideout. The base level block-out was provided by Deklan with the overall level designed by Deklan and Phoebe. Screenshots of the block out were taken by myself after pulling the level apart in Maya to get a better view for the sketch out. The sketches are open to interpretation due to scale differences between the actual model and my understanding of the scale within a 2D plane.
 
-Research and references compiled for the street and bar layout are attached below 
+Research and references compiled for the street and bar layout are attached below.
 
 ### Street Environment ###
 **Front**
@@ -48,7 +56,7 @@ The ground level of the gang hideout features an entry way (based on a typical A
 
 **Basement with VIP bar**
 
-The basement has the VIP bar room with plush seating, chairs and a long table with the wall behind it displaying deep timber shelves of liquor bottles and glasses, held in place behind glass windows. These shelves, bottles and windows can be represented as flat textures as players will not be able to interact with them. This room is based on Japanese bars and hostess clubs with an emphasis on it being low lit, intimate and luxurious. Tables with be decorated with ash trays, glasses and bottles that players can interact with. 
+The basement has the VIP bar room with plush seating, chairs and a long table with the wall behind it displaying deep timber shelves of liquor bottles and glasses, held in place behind glass windows. These shelves, bottles and windows can be represented as flat textures as players will not be able to interact with them. This room is based on Japanese bars and hostess clubs with an emphasis on it being low lit, intimate and luxurious. Tables with be decorated with ash trays, glasses and bottles that players can interact with. There is one entrance into the hall from behind the bar which leads to a room for the toilets and the staff room which has a stairway leading upstairs. 
 ![](https://cdn.discordapp.com/attachments/953100049905238056/964093340293423204/L1_Basement_3_floorplan_sketch2.png)
 
 _Previous layout after discussion with Deklan_
