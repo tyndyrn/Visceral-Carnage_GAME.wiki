@@ -18,18 +18,22 @@ Research and references compiled for the street and bar layout are attached belo
 
 ### Street Environment ###
 **Front**
+
 Store fronts with upper-level apartments are introduced start of the level. This layout was based on the cramped living spaces within Tokyo/Hong Kong where all space possible is utilised; shops on the lower levels with living apartments located above them. The illusion is that the player is leaving the main city streets to move into the darker side streets. Street and shop front lights illuminate the front of the level though all stores are closed. It’s late night, so nothing is accessible with doors locked. There are some sign lights down the side street with stronger lights at the end, inviting the player to come forward. 
 ![](https://cdn.discordapp.com/attachments/953100049905238056/963775090225451008/L1_front_sketch.png)
 
 **Side**
+
 The side street that leads towards the T junction and the gang hideout has a small side space that has another shop front and above apartments. Bins and vending machines can be found in these spaces with roller shutters hiding away shop fronts. Above the player are cables running between buildings and up the walls, with numerous air conditioning units positioned on ledges outside of windows. A few wall lights shine over objects placed on top of bins, which should encourage players to come closer to investigate and pick said objects up. These objects will be predominately bottles and cans.
 ![](https://cdn.discordapp.com/attachments/953100049905238056/963776167289163797/L1_backway_sketch.png)
 
 **Front of Hideout**
+
 The front of the hideout is non-descript and looks like an average homing complex with bars on the windows and the standard air-conditioning unit (which is a common object within the city streets). There is a nearby sign-holder near the stairway leading down to the well-lit entrance of the VIP bar.
 ![](https://cdn.discordapp.com/attachments/953100049905238056/964137645435392000/L1_front_hidehide_sketch.png)
 
 **Back of buildings facing the gang hideout front**
+
 Opposite of the hide out entrance are more shop fronts with upper apartment windows, balconies and air conditioning units. This is a stretch goal  though not all aspects need to be modeled. The back of the buildings are considered a low priority as the player will be spending most time moving towards the hideout and navigating the inside of it. Some of these details can be used for other external sides of the external buildings.
 ![](https://cdn.discordapp.com/attachments/953100049905238056/964137108983922708/L1_backwall_sketch.png)
 
