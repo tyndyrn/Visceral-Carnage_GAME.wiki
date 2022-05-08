@@ -40,6 +40,7 @@ Opposite of the hide out entrance are more shop fronts with upper apartment wind
 ### Gang Hide Out ###
 
 Note: with the following levels, Deklan created additional rooms and populated with creative freedom after these sketches were completed. Deklan and I discussed and concluded that the original hideout blockouts were too small.
+
 **Ground level with living space**
 
 ![](https://cdn.discordapp.com/attachments/953100049905238056/964138096318877766/L1_Ground_1_floorplan_sketch.png)
