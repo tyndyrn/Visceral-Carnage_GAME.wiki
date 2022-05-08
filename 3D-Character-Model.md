@@ -71,6 +71,8 @@ I didn't handle rigging the model when it was completed as I have little skill i
 ## Development Work in Progress And Notes
 
 ![WIP1](https://cdn.discordapp.com/attachments/960479039733260328/964408893893640262/unknown.png) ![WIP2](https://cdn.discordapp.com/attachments/960479039733260328/964415179368574976/unknown.png)
+In the initial stages, the model was split into its core pieces - the torso, arm, leg - which were separate from each other. I first detailed the key shapes of the torso, adding edgeloops under where the armpits, chest and waist would sit and defining musculature for the base body. After these more important vertices were added I started working on defining the pieces of the arm, working in broader shapes and trying to loosely match vertices between the arm/torso for when I would need to combine them.
+I then worked on the legs in a similar fashion, defining the key divisions and loosely detailing necessary shapes to give it a 'leg' look.
 
 ![WIP3](https://user-images.githubusercontent.com/102124248/166939089-a6f41180-e8bb-43bd-ac60-b54fd849dd8a.png)
 
