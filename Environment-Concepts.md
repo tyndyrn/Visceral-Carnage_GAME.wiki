@@ -8,7 +8,11 @@ Overall mood board for the environmental aesthetics of the game.
 Visceral Carnage has the visual aesthetics of the PlaySation1 with low polygon models and pixelated textures. The game inspirations are Hotline Miami and Yakuza 0 with the game play and setting theme influencing the design correspondingly. The key visual themes for Visceral Carnage are dark, gritty streets with contrasting neon-lights and vibes of the underground nightlife within a 1980s Tokyo/Hong Kong city setting. A few images represent key areas in the originally 3 planned levels – a VIP bar and gang hideout; pachinko bar and; warehouse. For the sake of the demo, only the gang hideout with an attached VIP bar will be focused on and showcased. All three levels will share the same visual theme of a night time infiltration of an area inhabited with “thugs” and removing them using the objects available on the level. The key game influences are Hotline Miami and Yakuza 0 which deal with “underground” societies.
 
 # Concept art #
-tbc
+Environment concept - dark and dingy with neon light accents
+![](https://cdn.discordapp.com/attachments/640545529582977055/972885096522715136/Concept_1.png)
+
+Quick visual concept of interactions between player and enemies - throwing objects causing the heads of the enemies to explode or disappear with a score appearing. 
+![](https://cdn.discordapp.com/attachments/640545529582977055/972891061137584188/concept_2.png)
 
 # Level 1 Concepting #
 
@@ -76,3 +80,17 @@ The images attached are screenshots from a YouTube blog video:
 https://www.youtube.com/watch?v=2eCzKFG66Mo
 I was predominately focused on the structures and objects that littered the narrow streets that aren't easily accessible through google maps.
 ![](https://cdn.discordapp.com/attachments/953100049905238056/968341091139080232/ref_streetNarrow.png)
+
+## Paint Overs ##
+
+### VIP Bar ###
+
+**Original**
+
+A screenshot taken from within the level with blocked out objects.
+![](https://cdn.discordapp.com/attachments/640545529582977055/972891945489825912/bar.PNG)
+
+**Paint over**
+
+This quick "paint-over" shows the layout of the VIP bar, with inspiration drawn from the VIP Bar moodboard.
+![](https://cdn.discordapp.com/attachments/640545529582977055/972875602564616242/VIPBar_PaintOver.png)
