@@ -41,19 +41,21 @@ After this process you are left with the first floor to the building you want, j
 # Method B:
 _This Method is used to create buildings that only have exteriors but these techniques also applies to just creating exterior features to buildings._
 
-I start with a cube and stretch it out to the length, width and height I would want the first floor to be.
+I start with a cube and stretch it out to the length, width and height I would want the first floor to be. Because this is meant to be a store front with a door to the right and a window to the left I add a single loop cut and move it to move more to the right.
+![2](https://user-images.githubusercontent.com/103009996/167280220-9b90c4a4-c719-49ee-8ed4-d86271196360.PNG)
 
-Because this is meant to be a store front with a door to the right and a window to the left I add a single loop cut and move it to move more to the right.
 
-I then would inset the bigger part of the meshes face to size it down and create the height and length of the window.
+I then would inset the bigger part of the meshes face to size it down and create the height and length of the window. I then add two loop cuts to the window and position them where I want the supports to be. I then select each loop cut and bevel to give them thickness.
+![4](https://user-images.githubusercontent.com/103009996/167280234-e5001854-e720-4ea7-9f10-3ea59bf26404.PNG)
 
-I then add two loop cuts to the window and position them where I want the supports to be.
-
-I then select each loop cut and bevel to give them thickness.
 
 Select each face and then extrude into the building.
+![4](https://user-images.githubusercontent.com/103009996/167280240-8299ac52-7f31-40c7-93c2-3b2b18ae797f.PNG)
+
 
 Then for the door, I would make a cube that is the height and width of what I want and then boolean difference into the building to create the door hole and make sure to clean the mesh afterwards.
+![5](https://user-images.githubusercontent.com/103009996/167280245-fe9a7430-e48c-40b4-8797-e884108246f0.PNG)
+
 
 Then after that I would make doors, add clutter props to the building such as vents, fans, rubbish, etc.
 
