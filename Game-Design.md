@@ -22,3 +22,6 @@ Weapon break mechanic: While everything is a weapon, those weapons will break if
 
 Scoring system: Killing enemies with specific weapons all gives a different score, combine this with a timer that counts how long its taken you to beat the level which will when combined give the player a grade for the level.
 
+# How do levels work
+
+Every level will start with the player near their vehicle, and their only job is to kill everyone in the level by any way that they want. Once every enemy is killed they are then prompted to return to the car and leave the level. Once at the car they can see their score, time and eventually their grade, after a couple seconds they will be moved to the next level.
