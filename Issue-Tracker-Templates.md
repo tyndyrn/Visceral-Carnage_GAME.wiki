@@ -1,4 +1,4 @@
-_Note: current version = Visceral Carnage Playtest Release v0.1 Alpha_
+_Note: Version used during May 10 playtest = Visceral Carnage Playtest Release v0.1 Alpha_
 
 ## Bug Template ##
 
