@@ -3,6 +3,8 @@
 
 -These assets are made to apply to several rooms, I've just grouped them by certain room sketches just to help organise them for everyone next semester
 
+-At the bottom of this page I've compiled some tutorials and reference images I think would be helpful if any non-modellers end up modelling :)
+
 _**-Please update these images if the concepts are adapted over the semester**_
 
 ***
@@ -45,10 +47,10 @@ _Note: this table appears in the "kitchen" reference as well_
 
 # Tutorials/References I think may be useful
 ## Youtube
-[Computer Chair](https://www.youtube.com/watch?v=DHeBUEDVKtk)
-[Standard Wooden Chair](https://www.youtube.com/watch?v=WIuWnyXX41Y)
-[Fridge - Find 80s appropriate reference though](https://www.youtube.com/watch?v=itnP-SYJizw)
-[Pillow](https://www.youtube.com/watch?v=y__tsqaKxxk)
+* [Computer Chair](https://www.youtube.com/watch?v=DHeBUEDVKtk)
+* [Standard Wooden Chair](https://www.youtube.com/watch?v=WIuWnyXX41Y)
+* [Fridge - Find 80s appropriate reference though](https://www.youtube.com/watch?v=itnP-SYJizw)
+* [Pillow](https://www.youtube.com/watch?v=y__tsqaKxxk)
 
 ## Photo References
 ![Toshiba Deltawave](https://user-images.githubusercontent.com/102124248/174462143-bbd09ecf-c442-42d2-b6f8-8b8193e7ad91.png)
