@@ -42,3 +42,17 @@ _Note: this table appears in the "kitchen" reference as well_
 ## Screenshot of completed Assets
 (Assets here, and notes for each, if any)
 **Presently, no specific assets have been completed for this room**
+
+# Tutorials/References I think may be useful
+## Youtube
+[Computer Chair](https://www.youtube.com/watch?v=DHeBUEDVKtk)
+[Standard Wooden Chair](https://www.youtube.com/watch?v=WIuWnyXX41Y)
+[Fridge - Find 80s appropriate reference though](https://www.youtube.com/watch?v=itnP-SYJizw)
+[Pillow](https://www.youtube.com/watch?v=y__tsqaKxxk)
+
+## Photo References
+![Toshiba Deltawave](https://user-images.githubusercontent.com/102124248/174462143-bbd09ecf-c442-42d2-b6f8-8b8193e7ad91.png)
+
+* This microwave is from 1985, apparently. I'm pretty sure this image is for the same as the one that appears in [this advert](https://youtu.be/bGdXirLZYLY), though the quality of the video makes it hard to be certain.
+* Alt reference for a similar-looking microwave is:
+ ![Additional Photo reference](https://external-preview.redd.it/V_g77kbdjPDcV7SY_p2Itg-oaenlCIVBLqmT5D2h6vI.png?auto=webp&s=4962fdb8375a9a9dbf330261da161e7cd5ad731e)
