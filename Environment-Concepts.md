@@ -7,6 +7,10 @@ Overall mood board for the environmental aesthetics of the game.
 ## General Description ##
 Visceral Carnage has the visual aesthetics of the PlaySation1 with low polygon models and pixelated textures. The game inspirations are Hotline Miami and Yakuza 0 with the game play and setting theme influencing the design correspondingly. The key visual themes for Visceral Carnage are dark, gritty streets with contrasting neon-lights and vibes of the underground nightlife within a 1980s Tokyo/Hong Kong city setting. A few images represent key areas in the originally 3 planned levels – a VIP bar and gang hideout; pachinko bar and; warehouse. For the sake of the demo, only the gang hideout with an attached VIP bar will be focused on and showcased. All three levels will share the same visual theme of a night time infiltration of an area inhabited with “thugs” and removing them using the objects available on the level. The key game influences are Hotline Miami and Yakuza 0 which deal with “underground” societies.
 
+Screenshots from the PS1 game Silent Hill (not mine, only for examples of the art direction we are going)
+![](https://cdn.discordapp.com/attachments/640545529582977055/1009741528517853294/silentHill_PS1_1.jpg)
+![](https://cdn.discordapp.com/attachments/640545529582977055/1009741674953588798/silentHill_PS1_2.jpg)
+
 # Concept art #
 Environment concept - dark and dingy with neon light accents
 ![](https://cdn.discordapp.com/attachments/640545529582977055/972885096522715136/Concept_1.png)
