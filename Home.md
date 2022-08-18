@@ -2,11 +2,13 @@ Welcome to the Visceral-Carnage_GAME wiki!
 
 **The Team of CRE312 **
 
-Deklan - _Asas621_ - Producer & Tech Lead - Level 3D modeler, Asset modeler
+Deklan - _Asas621_ - Tech Lead - Level 3D modeler, Asset modeler
 
-Jackson - _OverlordArt_ - Marketing Lead & Art Lead - Character artist
+Jackson - _OverlordArt_ - Marketing Lead & Art Lead - Character artist, 2D artist
 
-Kris - _tyndyrn_ - Design Lead & Test Lead - Environment artist
+Kris - _tyndyrn_ - Design Lead & Test Lead - Environment artist, 2D artist
+
+Tahlia - ??? - Producer - 2D artist
 
 
 ***
