@@ -8,7 +8,7 @@ Jackson - _OverlordArt_ - Marketing Lead & Art Lead - Character artist, 2D artis
 
 Kris - _tyndyrn_ - Design Lead & Test Lead - Environment artist, 2D artist
 
-Tahlia - ??? - Producer - 2D artist
+Tahlia - _witchypu_ - Producer - 2D artist
 
 
 ***
