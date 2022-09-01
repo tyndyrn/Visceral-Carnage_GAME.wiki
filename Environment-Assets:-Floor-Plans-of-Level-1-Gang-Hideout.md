@@ -7,6 +7,9 @@ The original asset sketch by Jackson:
 
 # Room Specific Draw Overs
 ## Floor Plan
+_Note: these screenshots were taken after objects had been modelled and placed into the scenes. 
+![](https://cdn.discordapp.com/attachments/640545529582977055/1014911780247572550/L1_ground_floorPlan_text.png)
+![](https://cdn.discordapp.com/attachments/640545529582977055/1014911779693940746/L1_basement_floorPlan_text.png)
 
 ### Props throughout
 Some locations have key props found only in that room, though the majority of throwable items are located throughout the level without a defined home location. These include:
@@ -58,24 +61,7 @@ _Note: Each room will have a set number for some objects. If it is not specified
 ## 4) Upper Stairwell
 unavailable
 
-
-## 5) Storage Area
-![](https://cdn.discordapp.com/attachments/640545529582977055/1014895168094216253/L1_basement_backStorage_resize.png)
-### Key Props
-* 7x Metal Shelf Racks 
-* Bat
-* Crowbar
-Storage area can have a mix of many different props
-
-## 6) Lower Stairwell / Staff room
-unavailable
-### Key Props
-* 1x Circular table
-* 1x Whiteboard
-* 2x Wardrobes
-* 1x Long table
-
-## 7) "Boss" room / Meeting room
+## 5) "Boss" room / Meeting room
 ![](https://cdn.discordapp.com/attachments/953100049905238056/980442841270595624/L1_Ground_Boss_sai.png)
 ### Key Props
 * 1x Bonsai
@@ -86,13 +72,29 @@ unavailable
 Content examples for the wall scrolls:
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1014896592584712282/L1_Ground_Boss_scroll_details.png)
 
-## 8) Bunk room
+## 6) Bunk room
 ![](https://cdn.discordapp.com/attachments/953100049905238056/980299906663202846/L1_Ground_bunks_sai.png)
 ### Key Props
 * 3x Bunkbeds 
 * 3x Wardrobe
 * 1x Low cabinet
 * Pillows
+
+## 7) Lower Stairwell / Staff room
+unavailable
+### Key Props
+* 1x Circular table
+* 1x Whiteboard
+* 2x Wardrobes
+* 1x Long table
+
+## 8) Storage Room
+![](https://cdn.discordapp.com/attachments/640545529582977055/1014895168094216253/L1_basement_backStorage_resize.png)
+### Key Props
+* 7x Metal Shelf Racks 
+* Bat
+* Crowbar
+Storage area can have a mix of many different props
 
 ## 9) Toilets
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1014895168459116554/L1_basement_toilets_resize.png)
@@ -101,7 +103,7 @@ Content examples for the wall scrolls:
 * Cubical
 * generic hygiene accessories
 
-## 9) VIP Bar
+## 10) VIP Bar
 ![](https://cdn.discordapp.com/attachments/640545529582977055/972875602564616242/VIPBar_PaintOver.png)
 ### Key Props
 * All the bottles (no cans found here)
