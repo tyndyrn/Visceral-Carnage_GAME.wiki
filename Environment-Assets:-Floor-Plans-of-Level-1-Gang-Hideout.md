@@ -1,13 +1,14 @@
 # Designing of the Environment Assets
 
-A rough sketch was created by Jackson to give an idea of what kind of objects could be found within the level, and Kris used some of those objects (plus other research) to fill the draw overs. The designing and modelling of additional environment assets were based on the draw-overs completed by Kris in CRE311; the list of assets, in particular those used as weapons, were further refined in CRE312 and designed by Kris and Tahlia.
+Jackson created a selection of images to give an idea of what kind of objects could be found within the level. Kris used some of those objects (plus other research) to fill the draw overs after the main room components and block-ins had been created. The designing and modelling of additional environment assets were based on the draw-overs completed by Kris in CRE311; the list of assets, in particular those used as weapons, were further refined in CRE312 and designed by Kris and Tahlia.
 
-The original asset sketch by Jackson:
+The original asset turnarounds by Jackson:
 ![](https://cdn.discordapp.com/attachments/953092025895485460/975804549623336960/Props_and_UI_2.png)
 
 # Room Specific Draw Overs
 ## Floor Plan
-_Note: these screenshots were taken after objects had been modelled and placed into the scenes. 
+_Note: these screenshots were taken after objects had been modelled and placed into the scenes. Some object placements were determined by block-outs created by Deklan based off the floor plans in [Environment Concepts](https://github.com/tyndyrn/Visceral-Carnage_GAME/wiki/Environment-Concepts)_
+
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1014911780247572550/L1_ground_floorPlan_text.png)
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1014911779693940746/L1_basement_floorPlan_text.png)
 
