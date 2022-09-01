@@ -1,6 +1,8 @@
 # Designing of the Environment Assets
 
-The designing of the 3D environment assets are based on the draw overs completed by Kris in CRE311. A rough sketch was created by Jackson to give an idea of what kind of objects could be found within the level, and Kris used some of those objects (plus other research) to fill the draw overs. 
+A rough sketch was created by Jackson to give an idea of what kind of objects could be found within the level, and Kris used some of those objects (plus other research) to fill the draw overs. The designing and modelling of additional environment assets were based on the draw-overs completed by Kris in CRE311; the list of assets, in particular those used as weapons, were further refined in CRE312 and designed by Kris and Tahlia.
+
+The original asset sketch by Jackson:
 ![](https://cdn.discordapp.com/attachments/953092025895485460/975804549623336960/Props_and_UI_2.png)
 
 # Room Specific Draw Overs
