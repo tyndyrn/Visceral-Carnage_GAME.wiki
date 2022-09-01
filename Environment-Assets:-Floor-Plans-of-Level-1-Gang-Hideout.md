@@ -17,7 +17,9 @@ Some locations have key props found only in that room, though the majority of th
 * Cardboard boxes and containers
 * Ash trays (they smoked everywhere in the 80s)
 * Brick Telephone
+
 Full list of objects can be accessed here: [VC Objects SpreadSheet](https://docs.google.com/spreadsheets/d/1cqoIHZabKTdKaSeEnm4Cx8jasNhODbZs0mo4l7UXkbM/edit?usp=sharing)
+
 Throwable object design sheets can be accessed here: TBC
 
 _Note: Each room will have a set number for some objects. If it is not specified, there is no limit providing the number of assets are within reason_
