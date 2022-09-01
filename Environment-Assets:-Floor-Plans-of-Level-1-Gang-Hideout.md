@@ -47,6 +47,7 @@ _Note: Each room will have a set number for some objects. If it is not specified
 * 1x Microwave
 * 2x Pans
 * 1x Circular table
+* 1x Fridge
 * Cupboards lining the wall
 
 ## 3) "Security" room
@@ -56,7 +57,7 @@ _Note: Each room will have a set number for some objects. If it is not specified
 * 2x Speakers
 * Keyboards
 * 1x Wardrobe
-* 1x 
+* 1x Turn-dial safe
 
 ## 4) Upper Stairwell
 unavailable
