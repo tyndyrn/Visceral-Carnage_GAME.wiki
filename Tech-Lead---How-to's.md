@@ -1,3 +1,56 @@
-Hey, Deklan(Asas621) here. Everything going into this tech lead page will be tutorials on to how to make things with workflows I create for the team which I'll try to make as painless as possible. 
+## Tech Lead Introduction
+Hey, Asas621(Deklan) here. Everything going into this tech lead page will be tutorials on to how to make things with workflows I create for the team which I'll try to make as painless as possible. 
 
 This will cover a variety of workflows for substance painter, exporting, importing, etc.
+
+## Substance Painter Pixel8r Workflow
+Pixel8r tutorial. When you open substance painter you'll get this screen. Follow the settings in the picture to get the right settings to start your project. Make sure you select the right fbx file.
+![image](https://user-images.githubusercontent.com/103009996/188338370-f5ac5294-243a-49e9-8863-668b6994d37f.png)
+![image](https://user-images.githubusercontent.com/103009996/188338375-aac1b5da-f462-4585-8a55-f25370101db1.png)
+
+To install pixel8r into the project open the github repo and go to the tools section. Drag and drop pixel8r into the bottom bar then a new menu will appear asking you to install pixel8r into susbtance.
+Change the settings to match what's on the picture and when its like the picture press ok. What this does is install pixel8r into your susbtance so when you start a new project pixel8r will always be in substance after this.
+![image](https://user-images.githubusercontent.com/103009996/188338380-fc2e1874-356e-4526-90e3-d36e297ee70d.png)
+![image](https://user-images.githubusercontent.com/103009996/188338387-92848f9d-f33c-4ab4-90d6-eed1e0b3d27f.png)
+
+To find pixel8r go to the filters tab and scroll down. The picture of the blue dog is the pixel8r filter we'll be using for all of our textures so make sure you remember this.
+![image](https://user-images.githubusercontent.com/103009996/188338392-87775081-b6c3-4732-83bc-24ecc453a845.png)
+
+Drag four pixel8rs into the layers tab and rename each to the ones in the picture. Diffuse, Normal, Height, and Data. Once renamed go to the properties tab and make sure that each named filter has their corresponding settings.
+Diffuse should only have color enabled.
+Normal should only have NRM enabled.
+Height should only have Height enabled
+Data should only have Rough and Metal enabled
+We do this to seperate each of the PBR materials into their own filters to have finer control over how the final texture will look.
+To change each setting simply just click on the "pixel8r 2.5" that belongs to each filter. The settings appear in the properties tab.
+Once you have the basic setup of pixel8r hierarchy made you can simply copy and paste this setup onto the other parts of the texture set list so you dont have to make it by hand over and over again.
+To make the model more compatible with the smart materials and to get a better looking model and material, Go to the texture set settings and scroll down. Bake mesh maps and set the output to 1024, make sure you have use low poly as high poly and then bake selected textures. This will now bake the model and when its done it'll have less problems with smart materials and just look better. On a side note in the texture set settings make sure you set "height to normal method" to smooth (sobel) otherwise when apply a material that has a extreme height value your entire material will break and look like a checkerboard.
+![image](https://user-images.githubusercontent.com/103009996/188338399-48183dc5-20ae-4589-8b20-d0b5ad37d174.png)
+
+To work with the pixel8r filter simply open the drop down tabs in the properties tab and start changing settings to your liking. I recommend enabling the Bayer dither type and change the value to be a subtle setting. This adds a nice pattern that breaks up the repetitiveness of some textures repeating over and over while also giving the material a nice texture to it.
+
+The main part you'll work with is the dimensions>Square pixel count
+Changing the value here changes how detailed the material you have is. I recommend setting it to 1024 which is the max with the settings we started the project with and then slowly turn it down to get a better value. Keep in mind you can do this on every pixel8r filter so if you change the color filter it will only effect the color so if you want to change the normal, height or roughness you'll need to go to their corresponding filter and change the settings there
+![image](https://user-images.githubusercontent.com/103009996/188338407-86ab661b-67b3-4a9d-87ec-71a0ec14a9ff.png)
+
+Here i changed all the filters to be 1024 SPC (square pixel count) and then went to the diffuse filter, added the bayer dither type and then changed only the SPC on diffuse filter. This is essentially the work flow and how you'll make the textures for the game.
+There is really no set settings that we will apply to every single model texture to ensure it gets the same results on every single model texture so you'll most likely be eyeballing and tweaking here and there to get similar results across the textures you make. It's quite easy to eyeball it with how we set up the project so as long as you have reference material to how dense the SPC you want you'll get it 90% of the time
+I'll post some examples of Textures we already have so you get an idea of how dense the SPC should be for the textures you make
+A good thing to keep in mind is that based on how big the models and uv's are is whats gonna change how much the SPC value will need to change to get the same result across all models which is why there is no set "copy and paste these settings and done"
+![image](https://user-images.githubusercontent.com/103009996/188338447-680b1bc7-6f83-44f2-a74b-80d115f3b182.png)
+
+When working on the buildings you may get a problem where the seams along the buildings are obvious or blatant, similar to this picture
+![image](https://user-images.githubusercontent.com/103009996/188338460-6cb7408b-bca3-4058-861a-649f69d0827e.png)
+
+To fix that just change the projection from UV projection to Tri planar projection in the projection settings
+![image](https://user-images.githubusercontent.com/103009996/188338467-9397c3ee-1edf-4591-8838-9a2d674d31ab.png)
+
+Also if there are specific areas you want to texture only but are having issues this tutorial should give you a way to fix that
+
+https://www.youtube.com/watch?v=n-hDakDNklc
+
+Also if you want more info on what everything in pixel8r does heres the user guide where the creator goes over every setting. Don't use the workflow he describes but take the information that he tells you and you can apply it to the current work flow. This video is for more information on dither types, quantizing, etc
+
+https://www.youtube.com/watch?v=7klql0-VVIw
+
+## Exporting from Substance Painter Pixel8r Tutorial
