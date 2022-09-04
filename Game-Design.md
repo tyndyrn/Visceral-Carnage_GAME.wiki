@@ -8,20 +8,29 @@ What are they hiding in that building and how many are there? What kind of score
 
 # Gameplay Mechanics
 
-One hit one kill: Everyone has one life so if anyone takes any damage they die instantly.
+**One hit one kill** 
+Everyone has one life so if anyone takes any damage they die instantly.
 
-Slow Mo: The player is equipped with the ability to slow down time, this lets the player get the advantage in those intense situations especially if they need to dodge bullets.
+**Slow Mo** 
+The player is equipped with the ability to slow down time, this lets the player get the advantage in those intense situations especially if they need to dodge bullets.
 
-X-Ray: The player is equipped with the ability to see enemies through walls for a set amount of time. This lets the player know where they need to go and gives them the advantage when they enter a fight.
+**X-Ray** 
+The player is equipped with the ability to see enemies through walls for a set amount of time. This lets the player know where they need to go and gives them the advantage when they enter a fight.
 
-Everything is a weapon: Anything that is intractable by the player can be used as a weapon just by picking it up and swinging or throwing it with enough force.
+**Everything is a weapon**
+Anything that is intractable by the player can be used as a weapon just by picking it up and swinging or throwing it with enough force.
 
-Conventional weapons: on top of having everything as a weapon there are conventional weapons such as guns which have a set amount of ammo and can also be used as a melee weapon if needed.
+**Conventional weapons**
+On top of having everything as a weapon there are conventional weapons such as guns which have a set amount of ammo and can also be used as a melee weapon if needed.
 
-Weapon break mechanic: While everything is a weapon, those weapons will break if used, This forces the player to constantly be on the move using what ever they can find as a weapon rather than sticking with the single weapon.
+**Weapon break mechanic** 
+While everything is a weapon, those weapons will break if used, This forces the player to constantly be on the move using what ever they can find as a weapon rather than sticking with the single weapon. When the object makes contact with the enemy, a particle animation will occur on impact and remain for a few sections while the object is removed from the scene. This will discourage players from trying to spend time attempting to interact with used weapons and reduce lag from multiple objects.
 
-Scoring system: Killing enemies with specific weapons all gives a different score, combine this with a timer that counts how long its taken you to beat the level which will when combined give the player a grade for the level.
+**Scoring system** 
+Killing enemies with specific weapons all gives a different score, combine this with a timer that counts how long its taken you to beat the level which will when combined give the player a grade for the level.
 
 # How do levels work
 
 Every level will start with the player near their vehicle, and their only job is to kill everyone in the level by any way that they want. Once every enemy is killed they are then prompted to return to the car and leave the level. Once at the car they can see their score, time and eventually their grade, after a couple seconds they will be moved to the next level.
+
+NOTE: Multiple levels will not be implemented at this stage
