@@ -30,7 +30,8 @@ _Note: Each room will have a set number for some objects. If it is not specified
 
 ## 1) "TV" Room
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1014895170036183151/L1_Ground_living_resize.png)
-### Key Props
+
+**Key Props**
 * Arcade machine
 * 1x Box Tv
 * 1x Console
@@ -42,7 +43,8 @@ _Note: Each room will have a set number for some objects. If it is not specified
 
 ## 2) Kitchen Space
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1014895169641906256/L1_Ground_kitchen_resize.png)
-### Key Props
+
+**Key Props**
 * 1x Rice cooker
 * 1x Portable stove
 * 1x Microwave
@@ -53,7 +55,8 @@ _Note: Each room will have a set number for some objects. If it is not specified
 
 ## 3) "Security" room
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1014895170367528970/L1_Ground_securityRoom_resize.png)
-### Key Props
+
+**Key Props**
 * 5x Monitors
 * 2x Speakers
 * Keyboards
@@ -65,7 +68,8 @@ unavailable
 
 ## 5) "Boss" room / Meeting room
 ![](https://cdn.discordapp.com/attachments/953100049905238056/980442841270595624/L1_Ground_Boss_sai.png)
-### Key Props
+
+**Key Props**
 * 1x Bonsai
 * 5x Long couches
 * 1x Long table
@@ -76,7 +80,8 @@ Content examples for the wall scrolls:
 
 ## 6) Bunk room
 ![](https://cdn.discordapp.com/attachments/953100049905238056/980299906663202846/L1_Ground_bunks_sai.png)
-### Key Props
+
+**Key Props**
 * 3x Bunkbeds 
 * 3x Wardrobe
 * 1x Low cabinet
@@ -84,7 +89,7 @@ Content examples for the wall scrolls:
 
 ## 7) Lower Stairwell / Staff room
 unavailable
-### Key Props
+**Key Props**
 * 1x Circular table
 * 1x Whiteboard
 * 2x Wardrobes
@@ -92,7 +97,8 @@ unavailable
 
 ## 8) Storage Room
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1014895168094216253/L1_basement_backStorage_resize.png)
-### Key Props
+
+**Key Props**
 * 7x Metal Shelf Racks 
 * Bat
 * Crowbar
@@ -100,14 +106,16 @@ Storage area can have a mix of many different props
 
 ## 9) Toilets
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1014895168459116554/L1_basement_toilets_resize.png)
-### Key Props
+
+**Key Props**
 * Urinal
 * Cubical
 * generic hygiene accessories
 
 ## 10) VIP Bar
 ![](https://cdn.discordapp.com/attachments/640545529582977055/972875602564616242/VIPBar_PaintOver.png)
-### Key Props
+
+**Key Props**
 * All the bottles (no cans found here)
 * Shot glasses
 * 2x Bonsai
