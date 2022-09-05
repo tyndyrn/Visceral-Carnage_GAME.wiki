@@ -3,6 +3,8 @@ Hey, Asas621(Deklan) here. Everything going into this tech lead page will be tut
 
 This will cover a variety of workflows for substance painter, exporting, importing, etc.
 
+***
+
 ## Substance Painter Pixel8r Workflow
 Pixel8r tutorial. When you open substance painter you'll get this screen. Follow the settings in the picture to get the right settings to start your project. Make sure you select the right fbx file.
 ![image](https://user-images.githubusercontent.com/103009996/188338370-f5ac5294-243a-49e9-8863-668b6994d37f.png)
@@ -51,6 +53,8 @@ When working on the buildings you may get a problem where the seams along the bu
 To fix that just change the projection from UV projection to Tri planar projection in the projection settings
 ![image](https://user-images.githubusercontent.com/103009996/188338467-9397c3ee-1edf-4591-8838-9a2d674d31ab.png)
 
+***
+
 Also if there are specific areas you want to texture only but are having issues this tutorial should give you a way to fix that
 
 https://www.youtube.com/watch?v=n-hDakDNklc
@@ -59,4 +63,37 @@ Also if you want more info on what everything in pixel8r does heres the user gui
 
 https://www.youtube.com/watch?v=7klql0-VVIw
 
+***
+
 ## Exporting from Substance Painter Pixel8r Tutorial
+Exporting from Substance Painter is very simple but there are certain things we need to enable to get the best quality as well as to make sure we actually export all our textures in a format we can actually use.
+
+So first things first is Save your project before you export. This is so if you need to make altercations to your textures or feel like changing them later on then all you need to do is open the saved file and then start from where you left off.
+
+Once you have saved and are now fully ready to export your textures in the top left of Substance Painter click file>Export Textures or you can just press ctrl+shift+E to export.
+![1](https://user-images.githubusercontent.com/103009996/188339075-62ab6456-4a94-4a14-83dc-b8ed96b7b7fb.PNG)
+
+After opening the export textures menu you'll be prompted with a barrage of options. Don't worry theres only a couple settings you'll need to change which I'll go over.
+There are a few important settings that you MUST make sure is right otherwise the textures will be unusable for what we're trying to do.
+![2](https://user-images.githubusercontent.com/103009996/188339229-a7708591-c030-4bbf-916c-613b94351302.PNG)
+
+***
+
+These are the main settings you need to make sure is correct:
+* make sure "Padding" is set to "No padding (passthrough)".
+* "Size" is set to 1024.
+* "File type" is set to "png" and is in "8 bits".
+* "Output template" is set to 'PBR Metallic Roughness".
+* Make sure your "Output directory" is set to an area that you know. The last thing you want is textures dumped randomly onto your pc.
+
+***
+
+While the list is a quick rundown on what needs to be set to get the right settings this part is up to you entirely.
+The global settings on the left control what parts of the models actually get exported; For example the gun is broken down into 6 parts, with all of them ticked it will export all 6 parts textures which is 36 textures but if I were to untick 3 of the 6 parts then it will only export the 3 parts worth of textures.
+
+There are some reasons why you would untick certain parts of the model such as if you only made a minor change to a specific part so to save time you only re export that specific parts textures but that's rather advanced so if you are unsure I would recommend just re-exporting the entire models worth of textures.
+
+_TLDR - Textures will only be exported for parts of the gun if the the actual part of the gun is ticked in the global settings._
+
+***
+
