@@ -1,5 +1,5 @@
 # Environment Assets
-Listing of assets with completed object turn arounds. Some of these objects are specific to set locations - a complete list of key objects and their locations within the first level's gang hide out can be found on the [Environment Assets: Floor Plans of Level 1 Gang Hideout](https://github.com/tyndyrn/Visceral-Carnage_GAME/wiki/Environment-Assets:-Floor-Plans-of-Level-1-Gang-Hideout) page.
+Listing of assets with completed object turn arounds. Some of these objects are specific to set locations - a complete list of key objects and their locations within the first level's gang hide out can be found on the [Environment Assets: Level 1b Gang Hideout](https://github.com/tyndyrn/Visceral-Carnage_GAME/wiki/Environment-Assets:-Level-1b-Gang-Hideout) and TBC pages.
 
 Objects are listed alphabetically, and include notes from their designers (copied from discord). Any photos included are for reference in the designing of the turnarounds. 
 Further information about objects and their development progress can be seen [here](https://docs.google.com/spreadsheets/d/1cqoIHZabKTdKaSeEnm4Cx8jasNhODbZs0mo4l7UXkbM/edit?usp=sharing).
