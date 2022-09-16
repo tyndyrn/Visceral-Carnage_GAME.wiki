@@ -25,7 +25,7 @@ This is predominately for Thalia, but anyone can create stamps if they so desire
 
 Designs are to be based on realism - i.e. anything that would realistically be used for marketing in Japan and internationally during the 1980s. Granted some Japanese advertisements from the 1980s were bizarre so feel free to incorporate that.
 I've set a up a pinterest board with some posters, bottles, cans and vending machines from around that time period here:
-[VC Reference Material](https://www.pinterest.com.au/huelik/vc-reference-material)
+[VC Reference Material](https://pin.it/1175yjT)
 
 Also found this neat article about Japanese whiskey from 1980s for label reference, but avoid replicating entirely. Some of the bottle shapes we have in game don't match any of these anyhow
 [Forgotten Japanese Whiskies of the 1980s and 90s](https://aarongilbreath.medium.com/forgotten-japanese-whiskies-of-the-1980s-and-90s-20bc3dea3d13)
