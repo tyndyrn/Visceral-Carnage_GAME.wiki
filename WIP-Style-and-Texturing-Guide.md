@@ -1,5 +1,5 @@
 ## WIP
-To be worked on as time allows while working on textures, etc. Planned finish date 26 Sept.
+To be worked on as time allows while working on textures, etc. Planned finish date 18 Sept.
 
 # Style Guide
 This is predominately for all the illustrations and art produced for in game assets and marketing
@@ -20,6 +20,9 @@ This is predominately for Thalia, but anyone can create stamps if they so desire
 * stamp ratio is 1:1 so make sure you use a square canvas - a different ratio will cause stretching.
 * png is used for the colour image
 * jpg is used for the alpha (black background, shape of image in white
+* If not providing an alpha for a stamp and the stamp should have distinct outlines all round, give some buffer between the image and the edges of the canvas to avoid the extreme edges of the image fading out due to the brush. 
+* Keep the stamps brightly coloured and on the lighter end of the spectrum. We've yet to test how they will appear with the in-game lighting. Information will be updated after testing!
+* Retain all files used for creating the stamps, save as psd. files (Kris uses PaintTool Sai at home, which is limited in what file types it can open ): )
 
 **Reference images**
 
