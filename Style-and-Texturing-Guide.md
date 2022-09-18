@@ -3,6 +3,16 @@ This is predominately for all the illustrations and art produced for in game ass
 
 ## Art Guide
 
+This is gonna be edited but this is what I have at the moment for a general idea of the art style to be used in marketing materials - though I am open to constructive feedback if people feel the style doesn't match. Thus these are subject to change dependant on the feedback received. 
+
+General summary is:
+* Dark shadows without gradient shading
+* Linework of varying thickness, tapering off to sharp points
+* Bright neons for rim lights or highlights - think of it as colours bouncing off the neon lighting from the surrounds or other bulb men. 
+* Angular strokes and shapes are more pronounced than curves (most noticeable on the bulb heads)
+
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1021059280163582042/ArtStyleGuide.png)
+
 ## Texturing Guide
 
 We are going for realism or as realistic as possible with pixelated textures. Finer details are expected to be lost, but we want to suggest that there are finer details. 
