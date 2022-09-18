@@ -1,7 +1,9 @@
 # Style Guide
-This is predominately for all the illustrations and art produced for in game assets and marketing
+This is predominately for all the illustrations and art produced for in game assets and marketing. It's been split into Art and Texturing.
 
-## Texturing - standard
+## Art Guide
+
+## Texturing Guide
 
 We are going for realism or as realistic as possible with pixelated textures. Finer details are expected to be lost, but we want to suggest that there are finer details. 
 
