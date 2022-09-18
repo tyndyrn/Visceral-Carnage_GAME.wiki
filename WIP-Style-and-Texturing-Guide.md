@@ -11,7 +11,8 @@ We are going for realism or as realistic as possible with pixelated textures. Fi
 ### Pixel8r
 see [Deklan's Pixel9r tutorial](https://github.com/tyndyrn/Visceral-Carnage_GAME/wiki/Tech-Lead---How-to's#substance-painter-pixel8r-workflow). 
 NOTE **Use Dither: Bayer in the Diffuse layer** 
-(screenshots to come with where to find this and what textile density we want across objects)
+Change it in the Diffuse Layer of Pixel8r, located under Dithering, as wlel as change the Pixelated Style to Nearest Softer (it looks nicer imo)
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1020980417786019860/DitherDetails_highlights.png)
 
 ### The Stamps
 This is predominately for Thalia, but anyone can create stamps if they so desire.
@@ -19,7 +20,7 @@ This is predominately for Thalia, but anyone can create stamps if they so desire
 **Important to note:**
 * stamp ratio is 1:1 so make sure you use a square canvas - a different ratio will cause stretching.
 * png is used for the colour image
-* jpg is used for the alpha (black background, shape of image in white
+* jpg is used for the alpha (black background, white silhouette)
 * If not providing an alpha for a stamp and the stamp should have distinct outlines all round, give some buffer between the image and the edges of the canvas to avoid the extreme edges of the image fading out due to the brush. 
 * Keep the stamps brightly coloured and on the lighter end of the spectrum. We've yet to test how they will appear with the in-game lighting. Information will be updated after testing!
 * Retain all files used for creating the stamps, save as psd. files (Kris uses PaintTool Sai at home, which is limited in what file types it can open ): )
@@ -58,4 +59,21 @@ Useful videos to watch on the method are here:
 * [Decals and Alphas in Substance Painter by jofftect @ youtube](https://www.youtube.com/watch?v=rB1flXDHIxE)
 * [Substance Painter, Adobe Photoshop - How To Stamp On Logos by Travis Davids @ youtube](https://www.youtube.com/watch?v=F4b287nwjYY)
 
-I will do a quick screenshot summary for reference (on Sunday 18/09/22)
+Quick Summary:
+* Open File Explorer to the location of the stamps. Click, drag and drop into the Assets Library. The following window will open:
+
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1020980007000100934/imPortResources.PNG)
+
+PNG Images should be recorded as texture, while JPG alphas (white silhouette, black background) are recorded as alpha. 
+It's not necessary to import to your library, it just means it will be in the asset list the next time you open the project.
+
+* Once imported the images will appear in your assets library. Go to Property - Paint. Click, drag and drop the alpha into the Alpha slot, and the image into the Base Color Slot, like below:
+
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1020980007922839562/imPortResources_properties.PNG)
+
+* If everything is in place properly the end results should look like this:
+
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1020980007528579162/imPortResources_paintOrStamp.PNG)
+
+Use the mouse to stamp the image in place. CLick-drag or using the stylus will drag the image as though it's a paintbrush.
+* If you have multiple images with the same alpha map, you only need to drag the images into the Base Color to change them. Not having an alpha map doesn't prevent the stamps from being used, but they will be restricted by the standard brush alpha (circular with fading outer edges)
