@@ -1,6 +1,3 @@
-## WIP
-To be worked on as time allows while working on textures, etc. Planned finish date 18 Sept.
-
 # Style Guide
 This is predominately for all the illustrations and art produced for in game assets and marketing
 
