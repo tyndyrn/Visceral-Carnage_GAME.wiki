@@ -4,11 +4,11 @@ Welcome to the Visceral-Carnage_GAME wiki!
 
 Deklan - _Asas621_ - Tech Lead - Level 3D modeler, Asset modeler
 
-Jackson - _OverlordArt_ - Marketing Lead & Art Lead - Character artist, 2D artist
+Jackson - _OverlordArt_ - Test Lead - Character artist, 2D artist
 
-Kris - _tyndyrn_ - Design Lead & Test Lead - Environment artist, 2D artist
+Kris - _tyndyrn_ - Design & Art Lead - Environment artist, 2D artist
 
-Tahlia - _witchypu_ - Producer - 2D artist
+Tahlia - _witchypu_ - Producer & Marketing Lead - 2D artist
 
 
 ***
