@@ -13,6 +13,28 @@ General summary is:
 
 ![](https://cdn.discordapp.com/attachments/1014117577351495750/1021059280163582042/ArtStyleGuide.png)
 
+## Modelling information 
+
+* Keep to a range of 700 - 3000 tris
+* Minimize tri count where possible, but keep rounded objects round
+
+**Current known ranges of tris on objects**
+* Bottles : 656 - 864
+* Nambu m60 : 4388 **
+
+**_note: exception made for Nambu m60 as it is one of the first objects modelled before a tri-count was established. No others objects to be anywhere near this tri count!_
+
+Enemy characters (tri count exempted since they are special models)
+* Yakuza : 5596
+* Yankii : 5510
+
+## Unwrapping information
+
+* Always check that the textile density (using the checker pattern) is consistent across the entire model
+* No stretching textiles - this will show poorly with pixilation
+* No overlapping UVs
+* Maximum of 2 materials where necessary, otherwise keep to one; if clear distinct lines are absolutely necessary these are easier achieved using 2 materials. 
+
 ## Texturing Guide
 
 We are going for realism or as realistic as possible with pixelated textures. Finer details are expected to be lost, but we want to suggest that there are finer details. 
