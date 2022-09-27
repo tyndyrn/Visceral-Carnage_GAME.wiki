@@ -39,6 +39,10 @@ Enemy characters (tri count exempted since they are special models)
 
 We are going for realism or as realistic as possible with pixelated textures. Finer details are expected to be lost, but we want to suggest that there are finer details. 
 
+### Colour Schemes
+
+stuff to go here
+
 ### Pixel8r
 see [Deklan's Pixel9r tutorial](https://github.com/tyndyrn/Visceral-Carnage_GAME/wiki/Tech-Lead---How-to's#substance-painter-pixel8r-workflow). 
 NOTE **Use Dither: Bayer in the Diffuse layer** 
