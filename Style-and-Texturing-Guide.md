@@ -1,4 +1,7 @@
 ## _Last update: 06/10/22, revisions made to dithering and stamps_
+When making the stamps, click off all materials except color. Use height, roughness and metalness if desired. Height, roughness and metalness can be adjusted on the eraser as well if you don't like the effect.
+
+If using flat colours for textures, duplicate the Pixel8r diffuse layer, paste and then change the dithering type on the copy from Bayer to Blue Noise. 
 
 # Style Guide
 This is predominately for all the illustrations and art produced for in game assets and marketing. It's been split into Art and Texturing.
@@ -45,15 +48,26 @@ We are going for realism or as realistic as possible with pixelated textures. Fi
 
 stuff to go here
 
+
 ### Pixel8r
 see [Deklan's Pixel9r tutorial](https://github.com/tyndyrn/Visceral-Carnage_GAME/wiki/Tech-Lead---How-to's#substance-painter-pixel8r-workflow). 
-NOTE **Use Dither: Bayer in the Diffuse layer** 
-Change it in the Diffuse Layer of Pixel8r, located under Dithering, as well as change the Pixelated Style to Nearest Softer (it looks nicer imo)
-![](https://cdn.discordapp.com/attachments/1014117577351495750/1020980417786019860/DitherDetails_highlights.png)
 
 ### Dithering
 
-Dithering is used 
+Dithering is used to add variation and visual interest in the textures. This option is found on the Pixel8r 2.5 filter layer under **Properties - Filter -> Parameters -> Dithering**
+
+* **Only change the dithering in the Pixel8r 2.5 Diffuse** filter layer, as we only want to apply dithering to the colour material. Do not change it in any of the other layers.
+* Dithering type to use is **Bayer** in all textures
+* If using flat colours for textures, duplicate the Diffuse layer and place the copy under the original Diffuse layer. Then change the dithering type from Bayer into **Blue Noise**. The two dithering types will combine and create more visual interest.
+* For both dithering types ensure the blend mode is Soft Light
+* For both dithering types, keep the blend strength between 0.2 and 0.4 - adjust within this range to your taste.
+
+Also change **Pixelated Style -> Downscale Mode : Nearest Softer**
+
+Change it in the Diffuse Layer of Pixel8r, located under Dithering, as well as change the Pixelated Style to Nearest Softer (it looks nicer imo)
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1020980417786019860/DitherDetails_highlights.png)
+
+***
 
 ### The Stamps
 This is predominately for Thalia, but anyone can create stamps if they so desire.
