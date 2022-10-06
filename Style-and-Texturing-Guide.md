@@ -1,7 +1,9 @@
-## _Last update: 06/10/22, revisions made to dithering and stamps_
+## _Last update: 06/10/22, revisions made to dithering and stamps, and art_
 When making the stamps, click off all materials except color. Use height, roughness and metalness if desired. Height, roughness and metalness can be adjusted on the eraser as well if you don't like the effect.
 
-If using flat colours for textures, duplicate the Pixel8r diffuse layer, paste and then change the dithering type on the copy from Bayer to Blue Noise. 
+If using flat colours for textures, duplicate the Pixel8r diffuse layer, paste and then change the dithering type on the copy from Bayer to Blue Noise.
+
+Some gradient in the shadows is now an option 
 
 # Style Guide
 This is predominately for all the illustrations and art produced for in game assets and marketing. It's been split into Art and Texturing.
@@ -11,13 +13,14 @@ This is predominately for all the illustrations and art produced for in game ass
 This is gonna be edited but this is what I have at the moment for a general idea of the art style to be used in marketing materials - though I am open to constructive feedback if people feel the style doesn't match. Thus these are subject to change dependant on the feedback received. 
 
 General summary is:
-* Dark shadows without gradient shading
+* Dark shadows containing gradient shading
 * Linework of varying thickness, tapering off to sharp points
-* Bright neons for rim lights or highlights - think of it as colours bouncing off the neon lighting from the surrounds or other bulb men. 
+* Bright neons for rim lights or highlights - think of it as colours bouncing off the neon lighting from the surrounds or other bulb men but there's no sense to it. Colour them by gradient
 * Angular strokes and shapes are more pronounced than curves (most noticeable on the bulb heads)
 
 ![](https://cdn.discordapp.com/attachments/1014117577351495750/1021059280163582042/ArtStyleGuide.png)
 
+[Character art from 07/10/22](https://cdn.discordapp.com/attachments/1010783334294630460/1027610878746570783/CharacterARt.png) featuring Yankii and Yakuza
 ## Modelling information 
 
 * Keep to a range of 700 - 3000 tris
@@ -66,6 +69,9 @@ Also change **Pixelated Style -> Downscale Mode : Nearest Softer**
 
 Change it in the Diffuse Layer of Pixel8r, located under Dithering, as well as change the Pixelated Style to Nearest Softer (it looks nicer imo)
 ![](https://cdn.discordapp.com/attachments/1014117577351495750/1020980417786019860/DitherDetails_highlights.png)
+
+Texture Flow Chart featuring Tahlia's Ramen A-Frame
+![](https://cdn.discordapp.com/attachments/640545529582977055/1027575483648450622/textureFlowChart.png)
 
 ***
 
