@@ -1,3 +1,5 @@
+## _Last update: 06/10/22, revisions made to dithering and stamps_
+
 # Style Guide
 This is predominately for all the illustrations and art produced for in game assets and marketing. It's been split into Art and Texturing.
 
@@ -46,8 +48,12 @@ stuff to go here
 ### Pixel8r
 see [Deklan's Pixel9r tutorial](https://github.com/tyndyrn/Visceral-Carnage_GAME/wiki/Tech-Lead---How-to's#substance-painter-pixel8r-workflow). 
 NOTE **Use Dither: Bayer in the Diffuse layer** 
-Change it in the Diffuse Layer of Pixel8r, located under Dithering, as wlel as change the Pixelated Style to Nearest Softer (it looks nicer imo)
+Change it in the Diffuse Layer of Pixel8r, located under Dithering, as well as change the Pixelated Style to Nearest Softer (it looks nicer imo)
 ![](https://cdn.discordapp.com/attachments/1014117577351495750/1020980417786019860/DitherDetails_highlights.png)
+
+### Dithering
+
+Dithering is used 
 
 ### The Stamps
 This is predominately for Thalia, but anyone can create stamps if they so desire.
@@ -102,7 +108,9 @@ Quick Summary:
 PNG Images should be recorded as texture, while JPG alphas (white silhouette, black background) are recorded as alpha. 
 It's not necessary to import to your library, it just means it will be in the asset list the next time you open the project.
 
-* Once imported the images will appear in your assets library. Go to Property - Paint. Click, drag and drop the alpha into the Alpha slot, and the image into the Base Color Slot, like below:
+* Once imported the images will appear in your assets library. Go to Property - Paint. Click, drag and drop the alpha into the Alpha slot, and the image into the Base Color Slot, like the image below.
+* Under **materials** check off all options aside from color
+* If you do want height, metalness and roughness applied to a stamp, select and adjust accordingly. 
 
 ![](https://cdn.discordapp.com/attachments/1014117577351495750/1020980007922839562/imPortResources_properties.PNG)
 
