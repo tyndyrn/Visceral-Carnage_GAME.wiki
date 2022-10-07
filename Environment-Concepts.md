@@ -82,6 +82,9 @@ Looking at VIP bars that are small and intimate, particularly hostess clubs that
 
 Mainly considered streets that featured shop fronts and had sign posts displayed on the sides of buildings. Bins were also made note of for the side alley which is off the street leading to the hideout. Vending machines are a common sight in Japan and would make good space decoration. Most of these images were taken while navigating google maps and unfortunately are taken during the daytime. 
 ![](https://cdn.discordapp.com/attachments/953100049905238056/972817007953182750/Enviro_Moodboard_Street25.png)
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1017273912192671796/OutDoorStudy.png)
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1017273937144582215/OutDoorStudyWall.png)
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1027869496129630228/OutDoorStudy_HongKongSlums.png)
 
 **Narrow Alley ways**
 
