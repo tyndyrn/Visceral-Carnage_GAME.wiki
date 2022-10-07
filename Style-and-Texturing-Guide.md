@@ -23,7 +23,7 @@ General summary is:
 [Character art from 07/10/22](https://cdn.discordapp.com/attachments/1010783334294630460/1027610878746570783/CharacterARt.png) featuring Yankii and Yakuza
 ## Modelling information 
 
-* Keep to a range of 700 - 3000 tris
+* Keep to a range of 200 - 2000 tris
 * Minimize tri count where possible, but keep rounded objects round
 
 **Current known ranges of tris on objects**
