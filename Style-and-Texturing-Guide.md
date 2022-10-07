@@ -24,6 +24,8 @@ General summary is:
 ## Modelling information 
 
 * Keep to a range of 200 - 2000 tris
+* Small props between 200 - 700
+* Large props between 200 - 2000
 * Minimize tri count where possible, but keep rounded objects round
 
 **Current known ranges of tris on objects**
