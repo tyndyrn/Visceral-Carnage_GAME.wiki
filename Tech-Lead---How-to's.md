@@ -97,3 +97,17 @@ _TLDR - Textures will only be exported for parts of the gun if the the actual pa
 
 ***
 
+##How to boot project at uni
+
+I don't recommend doing this since it'll take forever to compile all the shaders but if necessary follow the guide.
+
+To do that access the Visceral Carnage GAME repository which can be accessed by copying the URL and adding a repo from URl.
+Once done access the project builds folder, select the latest build and download from the link provided.
+Once downloaded extract the zip so you have all the contents in its own folder and then double click the file ending in .uproject.
+It'll open up a unreal engine boot window and then you'll have to select the version of Unreal Engine to use, At university just use unreal engine 5.0 or some variation of that.
+Once done just leave it alone and it'll compile all the shaders. Once done open the content drawer and access the maps folder and open the file called Level1_REMAKE.
+Leave it alone and it'll eventually boot into the level and then compile the shaders for that level.
+Once done and to play simply change the play mode from windowed to VR play by clicking the symbol next to the play button and selecting VR play.
+Simply press VR play and then put the headset on and it'll work.
+
+
