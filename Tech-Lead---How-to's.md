@@ -97,7 +97,7 @@ _TLDR - Textures will only be exported for parts of the gun if the the actual pa
 
 ***
 
-##How to boot project at uni
+## How to boot project at uni
 
 I don't recommend doing this since it'll take forever to compile all the shaders but if necessary follow the guide.
 
@@ -109,5 +109,17 @@ Once done just leave it alone and it'll compile all the shaders. Once done open 
 Leave it alone and it'll eventually boot into the level and then compile the shaders for that level.
 Once done and to play simply change the play mode from windowed to VR play by clicking the symbol next to the play button and selecting VR play.
 Simply press VR play and then put the headset on and it'll work.
+
+IN ORDER FOR VR TO WORK BOTH OCULUS AND STEAMVR MUST BE RUNNING.
+
+***
+
+## How to get VR working at university
+
+This is fairly simple but can be confusing for the first time.
+Sign into a PC that has a VR headset attached and then boot up the Oculus app.
+Sign into Oculus and after that the first part is done.
+The second part is now signing into steam and booting steamVR.
+You'll know it worked when steamVR boots and shows a headset and two controllers as symbols on the little window of steamVR.
 
 
