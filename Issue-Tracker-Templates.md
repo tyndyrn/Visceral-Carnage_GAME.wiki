@@ -49,3 +49,17 @@ _Version after Florian left the group and Deklan took on tech lead = Visceral Ca
 
     **Additional context**
     Add any other context or screenshots about the feature request here.
+
+## Texture Issues ##
+
+    **What Textures**
+    What textures are the ones needed to be changed?
+
+    **What is the direct issue**
+    What is wrong with the texture visually, describe it
+
+    **Describe the solution you’d like**
+    A clear and concise description of what you want to happen.
+
+    **Additional context**
+    Add any other context or screenshots about the feature request here.
