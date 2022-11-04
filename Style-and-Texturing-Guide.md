@@ -21,6 +21,17 @@ General summary is:
 ![](https://cdn.discordapp.com/attachments/1014117577351495750/1021059280163582042/ArtStyleGuide.png)
 
 [Character art from 07/10/22](https://cdn.discordapp.com/attachments/1010783334294630460/1027610878746570783/CharacterARt.png) featuring Yankii and Yakuza
+
+## Layer Guide for the Artwork
+Notes:
+* colours are flats or have minor gradients.
+* Use a Hard Round Pressure Brush at 100% opacity
+* Use an Air Brush or equivalent for the glow around the lightbulbs
+* Shade layer contains both the hard line black shadows and screentone dots. I used Photoshop's Kyle's Screentones 38 at texture scale of 300%, though I adjust according to the size of the image resolution. Opacity reduction for the edges of the hard shadows and screentone can be done but only minimally. 
+* Highlight line layer should ideally have bright colours at full saturation, and be a gradient of analogus colours. 
+* Shading can be used for the lightbulb with higher opacity at the edges. 
+![](https://cdn.discordapp.com/attachments/1010151831684534272/1038059036119138324/Layer_Guide.png)
+
 ## Modelling information 
 
 * Keep to a range of 200 - 2000 tris
