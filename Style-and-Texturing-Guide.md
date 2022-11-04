@@ -22,7 +22,7 @@ General summary is:
 
 [Character art from 07/10/22](https://cdn.discordapp.com/attachments/1010783334294630460/1027610878746570783/CharacterARt.png) featuring Yankii and Yakuza
 
-## Layer Guide for the Artwork
+### Layer Guide for the Artwork
 Notes:
 * colours are flats or have minor gradients.
 * Use a Hard Round Pressure Brush at 100% opacity
