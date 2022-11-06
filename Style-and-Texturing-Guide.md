@@ -58,7 +58,7 @@ Enemy characters (tri count exempted since they are special models)
 
 ## Texturing Guide
 
-We are going for realism or as realistic as possible with pixelated textures. Finer details are expected to be lost, but we want to suggest that there are finer details. 
+**We are going for realism or as realistic as possible with pixelated textures**. Finer details are expected to be lost, but we want to suggest that there are finer details. 
 
 ### Colour Schemes
 
