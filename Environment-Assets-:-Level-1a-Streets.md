@@ -2,6 +2,8 @@
 The following are quick sketch overs laying out the placement of assets around the scene.
 Updated 11/09/22
 
+Some props do have design sheets, please check: [Environment Assets: Individual Designs](https://github.com/tyndyrn/Visceral-Carnage_GAME/wiki/Environment-Assets-:-Individual-Designs) 
+
 ### Prop List
 * Blue/white trash bags
 * Black trash bags
