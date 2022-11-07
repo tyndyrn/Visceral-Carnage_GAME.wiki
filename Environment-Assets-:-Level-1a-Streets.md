@@ -36,3 +36,13 @@ Updated 11/09/22
 ![](https://cdn.discordapp.com/attachments/1010783400258437180/1018493466881302658/Streets_HideOutFront_sketch.png)
 ## Opposite Hide Out
 ![](https://cdn.discordapp.com/attachments/1010783400258437180/1018493467120386089/Streets_Opposite_sketch.png)
+
+## Street Sign information
+Kris messed up with the models and merged the two sections. We need to make sure we use max emissive for the emissive maps on the parts where we want the signs to illuminate. Information below!
+![](https://cdn.discordapp.com/attachments/640545529582977055/1039107622466502676/image.png)
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1039107813387026472/image.png)
+What it otherwise looks like when showing all material maps:
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1039108069965176862/image.png)
+
+Signs should be bright neon colours at max saturation either single colour or analogous gradients, ideally we want some of both across all street signs. Examples are below:
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1039112907813814282/image.png)
