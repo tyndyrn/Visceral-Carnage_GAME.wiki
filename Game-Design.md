@@ -34,3 +34,12 @@ Killing enemies with specific weapons all gives a different score, combine this 
 Every level will start with the player near their vehicle, and their only job is to kill everyone in the level by any way that they want. Once every enemy is killed they are then prompted to return to the car and leave the level. Once at the car they can see their score, time and eventually their grade, after a couple seconds they will be moved to the next level.
 
 NOTE: Multiple levels will not be implemented at this stage
+
+# Enemy Bulb Behaviours
+
+_As of 07/11/22_
+
+The lightbulb heads of the enemies change colours depending on their actions. 
+* **Green glow** Currently investigating their assigned routes. Player has not been noticed.
+* **Red Glow** Player has been noticed and enemy is actively chasing.
+* **Purple Glow** Enemy is within close range of the player and initiating an attack. Players have a few seconds to act before they are "dead" and transferred to the death screen. 
