@@ -27,7 +27,8 @@ General summary is:
 ### Layer Guide for the Artwork
 Notes:
 * colours are flats or have minor gradients.
-* Use a Hard Round Pressure Brush at 100% opacity
+* Use a Hard Round Pressure Brush at 100% opacity for the lineart
+* The lineart of the lightbulb is of the bulb colour
 * Use an Air Brush or equivalent for the glow around the lightbulbs
 * Shade layer contains both the hard line black shadows and screentone dots. I used Photoshop's Kyle's Screentones 38 at texture scale of 300%, though I adjust according to the size of the image resolution. Opacity reduction for the edges of the hard shadows and screentone can be done but only minimally. 
 * Highlight line layer should ideally have bright colours at full saturation, and be a gradient of analogus colours. 
