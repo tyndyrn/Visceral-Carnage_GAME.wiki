@@ -20,7 +20,9 @@ General summary is:
 
 ![](https://cdn.discordapp.com/attachments/1014117577351495750/1021059280163582042/ArtStyleGuide.png)
 
-[Character art from 07/10/22](https://cdn.discordapp.com/attachments/1010783334294630460/1027610878746570783/CharacterARt.png) featuring Yankii and Yakuza
+**note this is out of date!**[Character art from 07/10/22](https://cdn.discordapp.com/attachments/1010783334294630460/1027610878746570783/CharacterARt.png) featuring Yankii and Yakuza 
+
+[Current Character art featuring the Yankii - this is the style we are going with for the game's artwork!](https://cdn.discordapp.com/attachments/953092025895485460/1036991280699408394/unknown.png)
 
 ### Layer Guide for the Artwork
 Notes:
