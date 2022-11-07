@@ -8,7 +8,7 @@ Some gradient in the shadows is now an option
 # Style Guide
 This is predominately for all the illustrations and art produced for in game assets and marketing. It's been split into Art and Texturing.
 
-## Art Guide
+# Art Guide
 
 This is gonna be edited but this is what I have at the moment for a general idea of the art style to be used in marketing materials - though I am open to constructive feedback if people feel the style doesn't match. Thus these are subject to change dependant on the feedback received. 
 
@@ -24,7 +24,7 @@ General summary is:
 
 [Current Character art featuring the Yankii - this is the style we are going with for the game's artwork!](https://cdn.discordapp.com/attachments/953092025895485460/1036991280699408394/unknown.png)
 
-### Layer Guide for the Artwork
+## Layer Guide for the Artwork
 Notes:
 * colours are flats or have minor gradients.
 * Use a Hard Round Pressure Brush at 100% opacity for the lineart
@@ -35,7 +35,7 @@ Notes:
 * Shading can be used for the lightbulb with higher opacity at the edges. 
 ![](https://cdn.discordapp.com/attachments/1010151831684534272/1038059036119138324/Layer_Guide.png)
 
-## Modelling information 
+# Modelling information 
 
 * Keep to a range of 200 - 2000 tris
 * Small props between 200 - 700
@@ -52,26 +52,32 @@ Enemy characters (tri count exempted since they are special models)
 * Yakuza : 5596
 * Yankii : 5510
 
-## Unwrapping information
+# Unwrapping information
 
 * Always check that the textile density (using the checker pattern) is consistent across the entire model
 * No stretching textiles - this will show poorly with pixilation
 * No overlapping UVs
 * Maximum of 2 materials where necessary, otherwise keep to one; if clear distinct lines are absolutely necessary these are easier achieved using 2 materials. 
 
-## Texturing Guide
+# Texturing Guide
 
 **We are going for realism or as realistic as possible with pixelated textures**. Finer details are expected to be lost, but we want to suggest that there are finer details. 
 
-### Colour Schemes
+## Colour Schemes
 
 stuff to go here
 
+## Detailing on Props
+The game aesthetics is dirt and grim - we are set in 1980s crime-filled streets. **New and clean furniture and props are absent unless its for an area intended to impress such as the VIP Bar and the Boss Room.** Damage, staining and graffiti is expected on almost everything else. Keep it realistic and not over the top. An image below shows typical wear and tear:
+![](https://cdn.discordapp.com/attachments/640545529582977055/1039133783221342218/PropsFilth.png)
 
-### Pixel8r
+## Pixel8r
 see [Deklan's Pixel9r tutorial](https://github.com/tyndyrn/Visceral-Carnage_GAME/wiki/Tech-Lead---How-to's#substance-painter-pixel8r-workflow). 
 
-### Dithering
+## Pixel Consistency
+Many of the props have had their UVs checked against a base - in this case it was the urinal prop.
+
+## Dithering
 
 Dithering is used to add variation and visual interest in the textures. This option is found on the Pixel8r 2.5 filter layer under **Properties - Filter -> Parameters -> Dithering**
 
@@ -89,9 +95,7 @@ Change it in the Diffuse Layer of Pixel8r, located under Dithering, as well as c
 Texture Flow Chart featuring Tahlia's Ramen A-Frame
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1027575483648450622/textureFlowChart.png)
 
-***
-
-### The Stamps
+## The Stamps
 This is predominately for Thalia, but anyone can create stamps if they so desire.
 
 **Important to note:**
@@ -126,10 +130,7 @@ Since we pretending they are real objects, they should not have a discernable ou
 Also we want them as front facing objects or top facing objects depending on what is it and where it will be located. 
 e.g. if creating a stamp as a stand in for a can in the vending machine, use a rectangle shape.
 
-
-***
-
-### Applying the Stamps
+## Applying the Stamps
 
 Useful videos to watch on the method are here:
 * [Substance Painter - Importing images by jofftect @ youtube](https://www.youtube.com/watch?v=HVw5EuegHlg)
