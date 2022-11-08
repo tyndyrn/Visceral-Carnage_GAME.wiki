@@ -35,8 +35,13 @@ On a side note in the texture set settings make sure you set "height to normal m
 
 To work with the pixel8r filter simply open the drop down tabs in the properties tab and start changing settings to your liking. I recommend enabling the Bayer dither type and change the value to be a subtle setting. This adds a nice pattern that breaks up the repetitiveness of some textures repeating over and over while also giving the material a nice texture to it.
 
+**NOTE! The following is not necessary to do unless advised. Keep the dimensions to the geometric sequence to retain a common ratio. This means 2 4 8 16 32 64 128 256 512 1024 2048 etc.
+Using values outside of these will result in unusual patterns in the textures e.g. unintended stripes, circles and rectangles**
+
 The main part you'll work with is the dimensions>Square pixel count
-Changing the value here changes how detailed the material you have is. I recommend setting it to 1024 which is the max with the settings we started the project with and then slowly turn it down to get a better value. 
+Changing the value here changes how detailed the material you have is. I recommend setting it to 1024 which is the max with the settings we started the project with and then slowly turn it down to get a better value -- **use only values of the geometric sequence please!**
+**If applying to the Diffuse textures, make sure to apply it to both of them**
+
 Keep in mind you can do this on every pixel8r filter so if you change the color filter it will only effect the color so if you want to change the normal, height or roughness you'll need to go to their corresponding filter and change the settings there
 ![image](https://user-images.githubusercontent.com/103009996/188338407-86ab661b-67b3-4a9d-87ec-71a0ec14a9ff.png)
 
