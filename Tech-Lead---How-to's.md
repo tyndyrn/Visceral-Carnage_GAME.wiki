@@ -45,6 +45,8 @@ Changing the value here changes how detailed the material you have is. I recomme
 Keep in mind you can do this on every pixel8r filter so if you change the color filter it will only effect the color so if you want to change the normal, height or roughness you'll need to go to their corresponding filter and change the settings there
 ![image](https://user-images.githubusercontent.com/103009996/188338407-86ab661b-67b3-4a9d-87ec-71a0ec14a9ff.png)
 
+**Note: Outdated information below, please [Style and Texturing Guide](https://github.com/tyndyrn/Visceral-Carnage_GAME/wiki/Style-and-Texturing-Guide)**
+
 Here i changed all the filters to be 1024 SPC (square pixel count) and then went to the diffuse filter, added the bayer dither type and then changed only the SPC on diffuse filter. This is essentially the work flow and how you'll make the textures for the game.
 There is really no set settings that we will apply to every single model texture to ensure it gets the same results on every single model texture so you'll most likely be eyeballing and tweaking here and there to get similar results across the textures you make. It's quite easy to eyeball it with how we set up the project so as long as you have reference material to how dense the SPC you want you'll get it 90% of the time
 
