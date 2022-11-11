@@ -76,6 +76,10 @@ see [Deklan's Pixel9r tutorial](https://github.com/tyndyrn/Visceral-Carnage_GAME
 
 ## Pixel Consistency
 Many of the props have had their UVs checked against a base - in this case it was the urinal prop.
+Pixels should be 1:1 ratio - no rectangles. 
+
+Example in image below - the urinal and can display the desired pixel density while the other objects are too small (ignore the bucket, it shows ok in game)
+![](https://cdn.discordapp.com/attachments/640545529582977055/1039150037487337492/image.png)
 
 ## Dithering
 
