@@ -84,8 +84,14 @@ see [Deklan's Pixel9r tutorial](https://github.com/tyndyrn/Visceral-Carnage_GAME
 Example in image below - the urinal and can display the desired pixel density while the other objects are too small (ignore the bucket, it shows ok in game) These objects were all unwrapped in Maya in the same scene to ensure similar textile density. 
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1039150037487337492/image.png)
 
-If changes to Pixel Dimensions are necessary, follow the steps below:
+If changes to Pixel Dimensions are necessary i.e. pixel density is obviously too big or too small, this can be completed here:
+**Properties - Filter > Parameters > Dimensions**
+![](https://cdn.discordapp.com/attachments/640545529582977055/1040576144564559872/image.png)
+* Leave "Separate XY Pixel Count" as False since we want the pixels to be 1:1 in size.
+* **NOTE! Keep the dimensions to the geometric sequence to retain a common ratio.** This means 128, 256, 512, 1024 and 2048. Using values outside of these will result in unusual patterns in the textures e.g. unintended stripes, circles and rectangles which we do not want. 
+* **NOTE! Applicable only to Buildings** If you want higher textile density values e.g 2048, 4096 to obtain smaller pixels, change size in the General Properties:
 
+![](https://cdn.discordapp.com/attachments/640545529582977055/1040576185463218206/image.png)
 
 ## Dithering
 
