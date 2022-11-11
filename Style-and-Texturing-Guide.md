@@ -84,6 +84,9 @@ see [Deklan's Pixel9r tutorial](https://github.com/tyndyrn/Visceral-Carnage_GAME
 Example in image below - the urinal and can display the desired pixel density while the other objects are too small (ignore the bucket, it shows ok in game) These objects were all unwrapped in Maya in the same scene to ensure similar textile density. 
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1039150037487337492/image.png)
 
+If changes to Pixel Dimensions are necessary, follow the steps below:
+
+
 ## Dithering
 
 Dithering is used to add variation and visual interest in the textures. This option is found on the Pixel8r 2.5 filter layer under **Properties - Filter -> Parameters -> Dithering**
