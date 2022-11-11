@@ -73,12 +73,15 @@ The game aesthetics is dirt and grim - we are set in 1980s crime-filled streets.
 
 ## Pixel8r
 see [Deklan's Pixel9r tutorial](https://github.com/tyndyrn/Visceral-Carnage_GAME/wiki/Tech-Lead---How-to's#substance-painter-pixel8r-workflow). 
+**Note Please review the next step on Pixel Consistency**
 
 ## Pixel Consistency
-Many of the props have had their UVs checked against a base - in this case it was the urinal prop.
-Pixels should be 1:1 ratio - no rectangles. 
+* We aren't going for _exact_ pixel dimensions across all models but we want them to pass as similar as possible.
+* Many of the props have had their UVs checked against a base - in this case it was the urinal prop, so ideally there shouldn't be any need to adjust the pixel dimensions in pixel8r. 
+* Easiest way to visually compare and check is to drag-drop the props to test against (e.g. the urinal) into Unity/Maya/Blender and apply the **Diffuse** textures to the corresponding props.  
+* Pixels should be 1:1 ratio - no rectangles. 
 
-Example in image below - the urinal and can display the desired pixel density while the other objects are too small (ignore the bucket, it shows ok in game)
+Example in image below - the urinal and can display the desired pixel density while the other objects are too small (ignore the bucket, it shows ok in game) These objects were all unwrapped in Maya in the same scene to ensure similar textile density. 
 ![](https://cdn.discordapp.com/attachments/640545529582977055/1039150037487337492/image.png)
 
 ## Dithering
